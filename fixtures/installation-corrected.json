@@ -1,0 +1,186 @@
+{
+  "format": "peer-field-ledger-v1",
+  "events": [
+    {
+      "id": "a-light",
+      "author": "A",
+      "context": "installation-F17",
+      "metric": "light_period_s",
+      "kind": "observation",
+      "value": 8,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "b-sound",
+      "author": "B",
+      "context": "installation-F17",
+      "metric": "sound_period_s",
+      "kind": "observation",
+      "value": 12,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "ab-common",
+      "author": "A",
+      "context": "installation-F17",
+      "metric": "common_period_s",
+      "kind": "derived",
+      "value": 24,
+      "scope": "shared",
+      "parents": [
+        "a-light",
+        "b-sound"
+      ],
+      "supersedes": []
+    },
+    {
+      "id": "c-reveal",
+      "author": "C",
+      "context": "installation-F17",
+      "metric": "reveal_period_s",
+      "kind": "observation",
+      "value": 18,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "c-triple",
+      "author": "C",
+      "context": "installation-F17",
+      "metric": "triple_period_s",
+      "kind": "derived",
+      "value": 72,
+      "scope": "shared",
+      "parents": [
+        "ab-common",
+        "c-reveal"
+      ],
+      "supersedes": []
+    },
+    {
+      "id": "a-limit",
+      "author": "A",
+      "context": "installation-F17",
+      "metric": "exclusive_stop_s",
+      "kind": "observation",
+      "value": 60,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "b-phase",
+      "author": "B",
+      "context": "installation-F17",
+      "metric": "phase_range_s",
+      "kind": "observation",
+      "value": [
+        0,
+        17
+      ],
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "ab-plan",
+      "author": "A",
+      "context": "installation-F17",
+      "metric": "eligible_pairs",
+      "kind": "derived",
+      "value": [
+        [
+          24,
+          6
+        ],
+        [
+          48,
+          12
+        ]
+      ],
+      "scope": "shared",
+      "parents": [
+        "ab-common",
+        "c-reveal",
+        "a-limit",
+        "b-phase"
+      ],
+      "supersedes": []
+    },
+    {
+      "id": "c-next",
+      "author": "C",
+      "context": "installation-F17",
+      "metric": "next_triple_s",
+      "kind": "derived",
+      "value": 96,
+      "scope": "shared",
+      "parents": [
+        "ab-plan",
+        "ab-common",
+        "c-reveal"
+      ],
+      "supersedes": []
+    },
+    {
+      "id": "a-light-alt",
+      "author": "Reviewer",
+      "context": "installation-F17",
+      "metric": "light_period_s",
+      "kind": "observation",
+      "value": 10,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "a-light-confirmed",
+      "author": "Reviewer",
+      "context": "installation-F17",
+      "metric": "light_period_s",
+      "kind": "observation",
+      "value": 10,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": [
+        "a-light",
+        "a-light-alt"
+      ]
+    },
+    {
+      "id": "ab-common-revised",
+      "author": "Checker",
+      "context": "installation-F17",
+      "metric": "common_period_s",
+      "kind": "derived",
+      "value": 60,
+      "scope": "shared",
+      "parents": [
+        "a-light-confirmed",
+        "b-sound"
+      ],
+      "supersedes": []
+    },
+    {
+      "id": "ab-plan-revised",
+      "author": "Checker",
+      "context": "installation-F17",
+      "metric": "eligible_pairs",
+      "kind": "derived",
+      "value": [],
+      "scope": "shared",
+      "parents": [
+        "ab-common-revised",
+        "c-reveal",
+        "a-limit",
+        "b-phase"
+      ],
+      "supersedes": []
+    }
+  ]
+}

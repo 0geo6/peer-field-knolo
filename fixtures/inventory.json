@@ -1,0 +1,54 @@
+{
+  "format": "peer-field-ledger-v1",
+  "events": [
+    {
+      "id": "count",
+      "author": "Clerk",
+      "context": "stock-warehouse",
+      "metric": "on_hand",
+      "kind": "observation",
+      "value": 12,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "reserved",
+      "author": "Sales",
+      "context": "stock-warehouse",
+      "metric": "reserved",
+      "kind": "observation",
+      "value": 7,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "available",
+      "author": "Planner",
+      "context": "stock-warehouse",
+      "metric": "available",
+      "kind": "derived",
+      "value": 5,
+      "scope": "shared",
+      "parents": [
+        "count",
+        "reserved"
+      ],
+      "supersedes": []
+    },
+    {
+      "id": "allocation",
+      "author": "Planner",
+      "context": "stock-warehouse",
+      "metric": "can_allocate_4",
+      "kind": "derived",
+      "value": true,
+      "scope": "shared",
+      "parents": [
+        "available"
+      ],
+      "supersedes": []
+    }
+  ]
+}

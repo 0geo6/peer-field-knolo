@@ -1,0 +1,29 @@
+{
+  "format": "peer-field-ledger-v1",
+  "events": [
+    {
+      "id": "source",
+      "author": "A",
+      "context": "demo",
+      "metric": "copies",
+      "kind": "observation",
+      "value": 3,
+      "scope": "shared",
+      "parents": [],
+      "supersedes": []
+    },
+    {
+      "id": "result",
+      "author": "B",
+      "context": "demo",
+      "metric": "double",
+      "kind": "derived",
+      "value": 6,
+      "scope": "shared",
+      "parents": [
+        "source"
+      ],
+      "supersedes": []
+    }
+  ]
+}
