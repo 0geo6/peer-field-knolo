@@ -1,0 +1,65 @@
+{
+  "sha256": "a06e8b5f024c4ee9a21dacda8c8e2c41aa9fbc92e447a36febc7f649a508778f",
+  "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+  "eventCount": 8,
+  "liveRanges": 16,
+  "proof": [
+    {
+      "eventId": "count",
+      "token": "PFLEDGERNODE001",
+      "receiptId": "qr_0e0118a9aa914b0dbffa5656",
+      "bundleSha256": "sha256-1494206d7616a18e8035377ed8636a6f6eb6bbb43e29c629fe52aa58a848654e",
+      "ranges": 2
+    },
+    {
+      "eventId": "reserved",
+      "token": "PFLEDGERNODE002",
+      "receiptId": "qr_69fada79d8f54640ae946967",
+      "bundleSha256": "sha256-113f276e992b34b4baf36b434320e8e6d075f27561db7a7ef854688903b05ba1",
+      "ranges": 2
+    },
+    {
+      "eventId": "available",
+      "token": "PFLEDGERNODE003",
+      "receiptId": "qr_db4d3ed32a134fbfbedbc205",
+      "bundleSha256": "sha256-aa7d337636ee8de9ad833cc9da08595885a701d1b8f05858f381954a889bae69",
+      "ranges": 2
+    },
+    {
+      "eventId": "allocation",
+      "token": "PFLEDGERNODE004",
+      "receiptId": "qr_02881dc4f0bd47039af6b1f5",
+      "bundleSha256": "sha256-b1a41e9d023449f505e36544db4a1e7af90ba4cda9458a4efad80f81efb12a67",
+      "ranges": 2
+    },
+    {
+      "eventId": "count-alt",
+      "token": "PFLEDGERNODE005",
+      "receiptId": "qr_8e113dd1aed9465dafc01bb2",
+      "bundleSha256": "sha256-37afe4182e7142bb6550cae13af20ef26f59f7d1b52f923a465d3413cc6bac09",
+      "ranges": 2
+    },
+    {
+      "eventId": "count-confirmed",
+      "token": "PFLEDGERNODE006",
+      "receiptId": "qr_a7892c9ca2ef46fab21f89f9",
+      "bundleSha256": "sha256-4cd25db62959cf609246b253b5bbf9ba60510182ac50bde30973060ac8b3c728",
+      "ranges": 2
+    },
+    {
+      "eventId": "available-revised",
+      "token": "PFLEDGERNODE007",
+      "receiptId": "qr_59e0a5da3f29453985070b59",
+      "bundleSha256": "sha256-5f32c28fd9da341c88ad87beffd9e9fc8a85fa87b034b5ffe579d4653744bffa",
+      "ranges": 2
+    },
+    {
+      "eventId": "allocation-revised",
+      "token": "PFLEDGERNODE008",
+      "receiptId": "qr_4ed63d8eb46c4fb1be9b7f7a",
+      "bundleSha256": "sha256-2d0a5c587e7d7cadb0e365b40feb6f6515d090386010202e1c7050ce3605f67d",
+      "ranges": 2
+    }
+  ],
+  "scope": "Retrieval integrity only; ledger status is a separate deterministic evaluation"
+}
