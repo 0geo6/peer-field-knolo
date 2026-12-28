@@ -1,0 +1,87 @@
+{
+  "transport_checks": 49,
+  "validation_checks": [
+    {
+      "name": "All recorded transport assertions passed",
+      "passed": true
+    },
+    {
+      "name": "13 matching image hashes and all receipts present",
+      "passed": true
+    },
+    {
+      "name": "Nine shared events, all parents exist",
+      "passed": true
+    },
+    {
+      "name": "Lineage is acyclic",
+      "passed": true
+    },
+    {
+      "name": "C first saw only its seed observation and AB derived event",
+      "passed": true
+    },
+    {
+      "name": "C never received raw A/B measurements or phase/stop constraints",
+      "passed": true
+    },
+    {
+      "name": "D starts empty and receives exactly the nine accumulated events",
+      "passed": true
+    },
+    {
+      "name": "Observed periodicity matches supplied samples",
+      "passed": true
+    },
+    {
+      "name": "Gen 1 AB common recurrence",
+      "passed": true
+    },
+    {
+      "name": "Gen 1 C triple recurrence",
+      "passed": true
+    },
+    {
+      "name": "Gen 2 only eligible phase/time pairs are the reported plan",
+      "passed": true
+    },
+    {
+      "name": "Gen 2 C next event matches enumeration",
+      "passed": true
+    },
+    {
+      "name": "Fresh D solves changed variant, including new phase not in old plan",
+      "passed": true
+    },
+    {
+      "name": "D cites valid light and sound source events and invalidates old results",
+      "passed": true
+    },
+    {
+      "name": "Fresh no-pack control abstains without inventing missing facts",
+      "passed": true
+    },
+    {
+      "name": "Fresh plain-summary control solves arithmetic but has no provenance",
+      "passed": true
+    }
+  ],
+  "first_plan": [
+    [
+      24,
+      6
+    ],
+    [
+      48,
+      12
+    ]
+  ],
+  "variant_plan": [
+    [
+      24,
+      10
+    ]
+  ],
+  "variant_unshifted": 168,
+  "scope": "Deterministic check of synthetic values and recorded replies; not a new AI run"
+}

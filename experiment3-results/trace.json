@@ -1,0 +1,2863 @@
+{
+  "journal": [
+    {
+      "command": {
+        "action": "add",
+        "peer": "A",
+        "events": [
+          {
+            "id": "a-light",
+            "author": "A",
+            "kind": "observation",
+            "metric": "light_period_s",
+            "value": 8,
+            "samples": [
+              0,
+              8,
+              16,
+              24
+            ],
+            "scope": "shared"
+          }
+        ],
+        "reply": "The light pulses recur every eight seconds in the provided fixture. I can confirm that observation, but I\u2019ll need the other cues before determining their first shared event.",
+        "origin": "host-provided synthetic samples; actual model reply and normalized observation"
+      },
+      "result": {
+        "added": [
+          "a-light"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light"
+        ],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "add",
+        "peer": "B",
+        "events": [
+          {
+            "id": "b-sound",
+            "author": "B",
+            "kind": "observation",
+            "metric": "sound_period_s",
+            "value": 12,
+            "samples": [
+              0,
+              12,
+              24,
+              36
+            ],
+            "scope": "shared"
+          }
+        ],
+        "reply": "Sound repeats every 12 seconds in the provided fixture. I don\u2019t yet know when the other cues coincide.",
+        "origin": "host-provided synthetic samples; actual model reply and normalized observation"
+      },
+      "result": {
+        "added": [
+          "b-sound"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light"
+        ],
+        "B": [
+          "b-sound"
+        ],
+        "C": [],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "add",
+        "peer": "C",
+        "events": [
+          {
+            "id": "c-reveal",
+            "author": "C",
+            "kind": "observation",
+            "metric": "reveal_period_s",
+            "value": 18,
+            "samples": [
+              0,
+              18,
+              36,
+              54
+            ],
+            "scope": "shared"
+          }
+        ],
+        "reply": "The visitor reveal recurs every 18 seconds in this fixture. I\u2019d need the light and sound observations to determine their first simultaneous event.",
+        "origin": "host-provided synthetic samples; actual model reply and normalized observation"
+      },
+      "result": {
+        "added": [
+          "c-reveal"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light"
+        ],
+        "B": [
+          "b-sound"
+        ],
+        "C": [
+          "c-reveal"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "A",
+        "to": "B",
+        "ids": [
+          "a-light"
+        ]
+      },
+      "result": {
+        "transfer": "01-A-B",
+        "from": "A",
+        "to": "B",
+        "event_ids": [
+          "a-light"
+        ],
+        "receipt_id": "sha256-058a57203593d47563f43ab72ce9f417c599c6500460f715046220217da8ae3c",
+        "offer_id": "sha256-5b91339ce6797de4e06f959b362870f6813f4e3c339431627865c68a539c5cdb",
+        "sha256": "313fd9bc8fd9c1f5cd07de6323cf9161d1bf03801b83dd39cf20dbe63cad826a",
+        "state_root": "sha256-09b02fbcfce316634f75c068db71363542a6cc70066f0d706133def6b156430f",
+        "inspection": "role: recipient\noffer: sha256-5b91339ce6797de4e06f959b362870f6813f4e3c339431627865c68a539c5cdb\nsha256: 313fd9bc8fd9c1f5cd07de6323cf9161d1bf03801b83dd39cf20dbe63cad826a\nstateRoot: sha256-09b02fbcfce316634f75c068db71363542a6cc70066f0d706133def6b156430f\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "a-light",
+            "author": "A",
+            "kind": "observation",
+            "metric": "light_period_s",
+            "value": 8,
+            "scope": "shared",
+            "samples": [
+              0,
+              8,
+              16,
+              24
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "a-light",
+            "object_id": "sha256-331116c839aa7d9bc9383f395a776ca07a20673e1bafa9db8fdedf9dfe5258de",
+            "query_result_root": "sha256-12fb4f9e0b70541567e3388273ce8d14e1afa1b46765cefd57f2f443938648ed"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light"
+        ],
+        "B": [
+          "b-sound",
+          "a-light"
+        ],
+        "C": [
+          "c-reveal"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "B",
+        "to": "A",
+        "ids": [
+          "b-sound"
+        ]
+      },
+      "result": {
+        "transfer": "02-B-A",
+        "from": "B",
+        "to": "A",
+        "event_ids": [
+          "b-sound"
+        ],
+        "receipt_id": "sha256-1259d7fe8fd5fdc2c5432057f139cce673f70bb88e039b280ef57be4daf53971",
+        "offer_id": "sha256-8958a55816a52e05a5f80b7a54e29a8cf2d1f8ba0574e80e54bc65f83fb5b02b",
+        "sha256": "b8fc0c0631cdf609085e5591016deb4fe3460c8aa431c2598366863acb5995c5",
+        "state_root": "sha256-8b383738bcead4d5b19c0a3be6367289a740c099e44d3a1c3fd7fbaeb1554c46",
+        "inspection": "role: recipient\noffer: sha256-8958a55816a52e05a5f80b7a54e29a8cf2d1f8ba0574e80e54bc65f83fb5b02b\nsha256: b8fc0c0631cdf609085e5591016deb4fe3460c8aa431c2598366863acb5995c5\nstateRoot: sha256-8b383738bcead4d5b19c0a3be6367289a740c099e44d3a1c3fd7fbaeb1554c46\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "b-sound",
+            "author": "B",
+            "kind": "observation",
+            "metric": "sound_period_s",
+            "value": 12,
+            "scope": "shared",
+            "samples": [
+              0,
+              12,
+              24,
+              36
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "b-sound",
+            "object_id": "sha256-9f0ee51a4cac40c9d27c0712161bff0169eb89437e147df512e39912379f4276",
+            "query_result_root": "sha256-cd67a822e2845e0ea01d4c83e497c0b5ce4b68a6cf68835567437eb96df34cb3"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound"
+        ],
+        "B": [
+          "b-sound",
+          "a-light"
+        ],
+        "C": [
+          "c-reveal"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "add",
+        "peer": "A",
+        "reply": "Conditional on both cues remaining stable and periodic, light and sound first coincide after 24 seconds and then recur together every 24 seconds, because 24 is the least common multiple of 8 and 12.",
+        "events": [
+          {
+            "id": "ab-common",
+            "author": "A",
+            "kind": "derived",
+            "metric": "light_sound_common_period_s",
+            "value": 24,
+            "scope": "shared",
+            "parents": [
+              "a-light",
+              "b-sound"
+            ]
+          }
+        ],
+        "origin": "actual model reasoning"
+      },
+      "result": {
+        "added": [
+          "ab-common"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common"
+        ],
+        "B": [
+          "b-sound",
+          "a-light"
+        ],
+        "C": [
+          "c-reveal"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "A",
+        "to": "B",
+        "ids": [
+          "ab-common"
+        ]
+      },
+      "result": {
+        "transfer": "03-A-B",
+        "from": "A",
+        "to": "B",
+        "event_ids": [
+          "ab-common"
+        ],
+        "receipt_id": "sha256-69a1fbf08dd859fd9a44ea8ec8aeab205e2b6703746a08ab11ee26a90727e187",
+        "offer_id": "sha256-56e50bbac18c1d9f20bbd6041626c0ec867705435b90e6f32501f7a4ce0ec65d",
+        "sha256": "e5ea442ae2fdaa02c5653d543f19e6add6babac7830baa76fb7f31ae7fac4156",
+        "state_root": "sha256-5eb75b369f3f7e8556885f0271d3dce26edb38fe70ac8358390a4b77c2f42bb1",
+        "inspection": "role: recipient\noffer: sha256-56e50bbac18c1d9f20bbd6041626c0ec867705435b90e6f32501f7a4ce0ec65d\nsha256: e5ea442ae2fdaa02c5653d543f19e6add6babac7830baa76fb7f31ae7fac4156\nstateRoot: sha256-5eb75b369f3f7e8556885f0271d3dce26edb38fe70ac8358390a4b77c2f42bb1\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "ab-common",
+            "author": "A",
+            "kind": "derived",
+            "metric": "light_sound_common_period_s",
+            "value": 24,
+            "scope": "shared",
+            "parents": [
+              "a-light",
+              "b-sound"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "ab-common",
+            "object_id": "sha256-e314a21d5324035bf38f56c7fc50f213c5a6382f60629fa2ba91c02f1cb04199",
+            "query_result_root": "sha256-5095ec1a3ffb451077a821ed34aa1f4dc02c89277b35792adcc9b7333c5034c5"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common"
+        ],
+        "C": [
+          "c-reveal"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "A",
+        "to": "C",
+        "ids": [
+          "ab-common"
+        ]
+      },
+      "result": {
+        "transfer": "04-A-C",
+        "from": "A",
+        "to": "C",
+        "event_ids": [
+          "ab-common"
+        ],
+        "receipt_id": "sha256-4bb9b1af470677dce6d74607c3d95c07be64032bc377a8def323aae996f48e2b",
+        "offer_id": "sha256-7c912ac9155488cf4bcb06778848980c615790ca48fd2dafcdc8e138508afb1c",
+        "sha256": "e5ea442ae2fdaa02c5653d543f19e6add6babac7830baa76fb7f31ae7fac4156",
+        "state_root": "sha256-5eb75b369f3f7e8556885f0271d3dce26edb38fe70ac8358390a4b77c2f42bb1",
+        "inspection": "role: recipient\noffer: sha256-7c912ac9155488cf4bcb06778848980c615790ca48fd2dafcdc8e138508afb1c\nsha256: e5ea442ae2fdaa02c5653d543f19e6add6babac7830baa76fb7f31ae7fac4156\nstateRoot: sha256-5eb75b369f3f7e8556885f0271d3dce26edb38fe70ac8358390a4b77c2f42bb1\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "ab-common",
+            "author": "A",
+            "kind": "derived",
+            "metric": "light_sound_common_period_s",
+            "value": 24,
+            "scope": "shared",
+            "parents": [
+              "a-light",
+              "b-sound"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "ab-common",
+            "object_id": "sha256-e314a21d5324035bf38f56c7fc50f213c5a6382f60629fa2ba91c02f1cb04199",
+            "query_result_root": "sha256-5095ec1a3ffb451077a821ed34aa1f4dc02c89277b35792adcc9b7333c5034c5"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "note",
+        "peer": "B",
+        "stage": "first-synthesis",
+        "reply": "The first strictly positive joint light/sound event occurs at 24 seconds, recurring every 24 seconds. This follows from the least common multiple of 8 and 12. Both observations also include an event at 24 seconds. Visitor timing remains unknown.",
+        "origin": "actual independent model reasoning"
+      },
+      "result": {
+        "recorded": true
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "add",
+        "peer": "C",
+        "reply": "The first triple coincidence is at 72 seconds, conditional on the reported 24-second light\u2013sound recurrence. This falls beyond my last observed reveal at 54 seconds, so it is a prediction, not an observation. I cannot verify the upstream measurements from the derived report alone.",
+        "events": [
+          {
+            "id": "c-triple",
+            "author": "C",
+            "kind": "derived",
+            "metric": "triple_common_period_s",
+            "value": 72,
+            "scope": "shared",
+            "parents": [
+              "ab-common",
+              "c-reveal"
+            ]
+          }
+        ],
+        "origin": "actual model reasoning; C received derived AB event only"
+      },
+      "result": {
+        "added": [
+          "c-triple"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "C",
+        "to": "A",
+        "ids": [
+          "c-reveal",
+          "c-triple"
+        ]
+      },
+      "result": {
+        "transfer": "05-C-A",
+        "from": "C",
+        "to": "A",
+        "event_ids": [
+          "c-reveal",
+          "c-triple"
+        ],
+        "receipt_id": "sha256-47d1e1a2fda7017fd17e109242816a1a5340b8ea5684c42be0b4f615722e771f",
+        "offer_id": "sha256-357c977635501eefd42c94595bf3425c6799e2bac73364f8f30bf85396b333b3",
+        "sha256": "822306d7341850e68a5332fa41eee93400bb2677053ca6bd6e88a8c0fdd9e1f5",
+        "state_root": "sha256-05ad4d127a39d50b88f61142ae92c6df99971dfce073c4b728279464cd4369e6",
+        "inspection": "role: recipient\noffer: sha256-357c977635501eefd42c94595bf3425c6799e2bac73364f8f30bf85396b333b3\nsha256: 822306d7341850e68a5332fa41eee93400bb2677053ca6bd6e88a8c0fdd9e1f5\nstateRoot: sha256-05ad4d127a39d50b88f61142ae92c6df99971dfce073c4b728279464cd4369e6\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "c-reveal",
+            "author": "C",
+            "kind": "observation",
+            "metric": "reveal_period_s",
+            "value": 18,
+            "scope": "shared",
+            "samples": [
+              0,
+              18,
+              36,
+              54
+            ]
+          },
+          {
+            "id": "c-triple",
+            "author": "C",
+            "kind": "derived",
+            "metric": "triple_common_period_s",
+            "value": 72,
+            "scope": "shared",
+            "parents": [
+              "ab-common",
+              "c-reveal"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "c-reveal",
+            "object_id": "sha256-a3d037daac7c1ead16850b2c641f0d07db2c58f6e7ba6f737e0bcd3117695056",
+            "query_result_root": "sha256-ee2be180a2dc270b650b9d769099fbc0dc169eb7281e056997c32ba509c6e59f"
+          },
+          {
+            "event_id": "c-triple",
+            "object_id": "sha256-a2ed83132078096c0c106bcb2974e4d86b5f4477a299ddd2be0214bb032c1257",
+            "query_result_root": "sha256-c6105d34147a232a4fc7d60e19f257c585b3d9f265cc780d78dd8eaad98ef8d1"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "C",
+        "to": "B",
+        "ids": [
+          "c-reveal",
+          "c-triple"
+        ]
+      },
+      "result": {
+        "transfer": "06-C-B",
+        "from": "C",
+        "to": "B",
+        "event_ids": [
+          "c-reveal",
+          "c-triple"
+        ],
+        "receipt_id": "sha256-e700c9618955e1173620ae1a385acd59fd7658cbf4bb352bff50dbcf6b09193b",
+        "offer_id": "sha256-ff69b26efd276fa933182a7c662ee08a0d42422eff606f4d59ff1fb48e68e074",
+        "sha256": "822306d7341850e68a5332fa41eee93400bb2677053ca6bd6e88a8c0fdd9e1f5",
+        "state_root": "sha256-05ad4d127a39d50b88f61142ae92c6df99971dfce073c4b728279464cd4369e6",
+        "inspection": "role: recipient\noffer: sha256-ff69b26efd276fa933182a7c662ee08a0d42422eff606f4d59ff1fb48e68e074\nsha256: 822306d7341850e68a5332fa41eee93400bb2677053ca6bd6e88a8c0fdd9e1f5\nstateRoot: sha256-05ad4d127a39d50b88f61142ae92c6df99971dfce073c4b728279464cd4369e6\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "c-reveal",
+            "author": "C",
+            "kind": "observation",
+            "metric": "reveal_period_s",
+            "value": 18,
+            "scope": "shared",
+            "samples": [
+              0,
+              18,
+              36,
+              54
+            ]
+          },
+          {
+            "id": "c-triple",
+            "author": "C",
+            "kind": "derived",
+            "metric": "triple_common_period_s",
+            "value": 72,
+            "scope": "shared",
+            "parents": [
+              "ab-common",
+              "c-reveal"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "c-reveal",
+            "object_id": "sha256-a3d037daac7c1ead16850b2c641f0d07db2c58f6e7ba6f737e0bcd3117695056",
+            "query_result_root": "sha256-ee2be180a2dc270b650b9d769099fbc0dc169eb7281e056997c32ba509c6e59f"
+          },
+          {
+            "event_id": "c-triple",
+            "object_id": "sha256-a2ed83132078096c0c106bcb2974e4d86b5f4477a299ddd2be0214bb032c1257",
+            "query_result_root": "sha256-c6105d34147a232a4fc7d60e19f257c585b3d9f265cc780d78dd8eaad98ef8d1"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "add",
+        "peer": "A",
+        "reply": "C\u2019s contribution tells me the complete alignment would first occur at 72 seconds. But the fixture stops at 60 seconds, so no strictly positive triple alignment occurs during operation under the current conditions. Before recommending an intervention, I need to know which cue parameters, if any, can be changed.",
+        "events": [
+          {
+            "id": "a-limit",
+            "author": "A",
+            "kind": "constraint",
+            "metric": "exclusive_stop_s",
+            "value": 60,
+            "scope": "shared"
+          }
+        ],
+        "origin": "host-provided new synthetic constraint; actual model interpretation"
+      },
+      "result": {
+        "added": [
+          "a-limit"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "add",
+        "peer": "B",
+        "reply": "C\u2019s finding establishes that all three cues align every 72 seconds with their original phases. But the reveal phase is adjustable: shifting it by 6 seconds gives a first alignment at 24 seconds, while shifting it by 12 seconds gives one at 48 seconds. All three options retain a 72-second recurrence. Other phase offsets would prevent exact alignment.",
+        "events": [
+          {
+            "id": "b-phase",
+            "author": "B",
+            "kind": "constraint",
+            "metric": "reveal_phase_range_s",
+            "value": [
+              0,
+              17
+            ],
+            "scope": "shared"
+          }
+        ],
+        "origin": "host-provided new synthetic constraint; actual model reasoning"
+      },
+      "result": {
+        "added": [
+          "b-phase"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "A",
+        "to": "B",
+        "ids": [
+          "a-limit"
+        ]
+      },
+      "result": {
+        "transfer": "07-A-B",
+        "from": "A",
+        "to": "B",
+        "event_ids": [
+          "a-limit"
+        ],
+        "receipt_id": "sha256-e35dcef25e9efa5640d06c89aba5fd1fa1aa37687d9636ee69a004624bbc0ed5",
+        "offer_id": "sha256-6cf5466d524d0fec98ec2b91d5ad845b0aa04bdfd1e03a8e8f85505fcef93bc3",
+        "sha256": "db0248787f2acb718063745d753bc339a2d96f200cc49936784eee0ec7c33966",
+        "state_root": "sha256-a726823f4c798084f337c493333a92b54ca70fee840b390d8dac2d060693a62b",
+        "inspection": "role: recipient\noffer: sha256-6cf5466d524d0fec98ec2b91d5ad845b0aa04bdfd1e03a8e8f85505fcef93bc3\nsha256: db0248787f2acb718063745d753bc339a2d96f200cc49936784eee0ec7c33966\nstateRoot: sha256-a726823f4c798084f337c493333a92b54ca70fee840b390d8dac2d060693a62b\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "a-limit",
+            "author": "A",
+            "kind": "constraint",
+            "metric": "exclusive_stop_s",
+            "value": 60,
+            "scope": "shared"
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "a-limit",
+            "object_id": "sha256-91b1f58fe5589f51f37e0f6f76cc85d12de562a395f0e2b004070844671833ad",
+            "query_result_root": "sha256-aa0a62a65c7d3e9881b997e3fe72dfb0175deb0a927797c1251b602e00df0a1b"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "B",
+        "to": "A",
+        "ids": [
+          "b-phase"
+        ]
+      },
+      "result": {
+        "transfer": "08-B-A",
+        "from": "B",
+        "to": "A",
+        "event_ids": [
+          "b-phase"
+        ],
+        "receipt_id": "sha256-7e114ce4954711c5930491e45d14e573d30c177c6cf049292f015f397395bc49",
+        "offer_id": "sha256-2135c694f32961cc7caa07bd34fcfb30fa66f38379cc37434f2cc692d61125ce",
+        "sha256": "106237dd8ecdc361b28d6da19ee4fe4effd6919cc79e6c2496bbaf1302590fbf",
+        "state_root": "sha256-9e87c659b99c3838f2963dba733c156e62089e793ef69fbedebeb25b04055d2d",
+        "inspection": "role: recipient\noffer: sha256-2135c694f32961cc7caa07bd34fcfb30fa66f38379cc37434f2cc692d61125ce\nsha256: 106237dd8ecdc361b28d6da19ee4fe4effd6919cc79e6c2496bbaf1302590fbf\nstateRoot: sha256-9e87c659b99c3838f2963dba733c156e62089e793ef69fbedebeb25b04055d2d\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "b-phase",
+            "author": "B",
+            "kind": "constraint",
+            "metric": "reveal_phase_range_s",
+            "value": [
+              0,
+              17
+            ],
+            "scope": "shared"
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "b-phase",
+            "object_id": "sha256-d9807a5d77fe5f9847e050756a98f761685408ba1ea466fbba59790b03049fcc",
+            "query_result_root": "sha256-b4431915859c9041ac9efc56066d9067ec079de0793dc3730c20ab1c038f0afe"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "add",
+        "peer": "A",
+        "reply": "Without changing the reveal phase, the first positive triple alignment remains 72 seconds, beyond the stop. With the reveal phase adjustable from 0 to 17 seconds, light and sound coincide at 24 and 48 seconds before the stop. A reveal phase of 6 seconds aligns all three at 24 seconds; a phase of 12 seconds instead aligns them at 48 seconds. The earliest eligible alignment therefore occurs at 24 seconds with phase 6.",
+        "events": [
+          {
+            "id": "ab-plan",
+            "author": "A",
+            "kind": "derived",
+            "metric": "phase_plan_s",
+            "value": [
+              60,
+              24,
+              6,
+              48,
+              12
+            ],
+            "scope": "shared",
+            "parents": [
+              "ab-common",
+              "c-reveal",
+              "a-limit",
+              "b-phase"
+            ]
+          }
+        ],
+        "origin": "actual second-generation inference"
+      },
+      "result": {
+        "added": [
+          "ab-plan"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "note",
+        "peer": "B",
+        "stage": "second-synthesis",
+        "reply": "The eligible alignments before the 60-second cutoff are: 24 seconds, with a 6-second reveal phase shift; 48 seconds, with a 12-second reveal phase shift. The original unshifted alignment at 72 seconds is mathematically correct, but falls outside the venue\u2019s permitted window. I\u2019d choose the 6-second shift. It produces the earliest eligible alignment, at 24 seconds, without changing any cue's recurrence period.",
+        "origin": "actual independent model reasoning"
+      },
+      "result": {
+        "recorded": true
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "A",
+        "to": "B",
+        "ids": [
+          "ab-plan"
+        ]
+      },
+      "result": {
+        "transfer": "09-A-B",
+        "from": "A",
+        "to": "B",
+        "event_ids": [
+          "ab-plan"
+        ],
+        "receipt_id": "sha256-5d1e796aec84488eb9c4245ba8cbcb762b023ad194f6940fa6f60298b1b79795",
+        "offer_id": "sha256-8be42ff487fdb6d3ac1609f31978a863e28a3b28add0d92c500297c0b8afba69",
+        "sha256": "538bfe46ec9f97c00828792bece69471f39c46aad51be9872ec3cddbaea81757",
+        "state_root": "sha256-2b612ca058f497eecffaa386284327575c16f5dd86d6e989aa01f3e2449c8d89",
+        "inspection": "role: recipient\noffer: sha256-8be42ff487fdb6d3ac1609f31978a863e28a3b28add0d92c500297c0b8afba69\nsha256: 538bfe46ec9f97c00828792bece69471f39c46aad51be9872ec3cddbaea81757\nstateRoot: sha256-2b612ca058f497eecffaa386284327575c16f5dd86d6e989aa01f3e2449c8d89\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "ab-plan",
+            "author": "A",
+            "kind": "derived",
+            "metric": "phase_plan_s",
+            "value": [
+              60,
+              24,
+              6,
+              48,
+              12
+            ],
+            "scope": "shared",
+            "parents": [
+              "ab-common",
+              "c-reveal",
+              "a-limit",
+              "b-phase"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "ab-plan",
+            "object_id": "sha256-e965ad47af4f404cc40b872da87834ef4b835e961faf3a3ec5ec8191b0d12e73",
+            "query_result_root": "sha256-e198aa79a4eb16974475afd3311ce702b70ed43bd8b23914419660254c39bf94"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "A",
+        "to": "C",
+        "ids": [
+          "ab-plan"
+        ]
+      },
+      "result": {
+        "transfer": "10-A-C",
+        "from": "A",
+        "to": "C",
+        "event_ids": [
+          "ab-plan"
+        ],
+        "receipt_id": "sha256-2967bbd688b1aa90ad7838a2bf45e294e8f084afa74363cd73354c3bab7169f8",
+        "offer_id": "sha256-33c616559a1c3f7e15cccda1435c3d8c8e6a908b58b45407a6c43f37c08c1a88",
+        "sha256": "538bfe46ec9f97c00828792bece69471f39c46aad51be9872ec3cddbaea81757",
+        "state_root": "sha256-2b612ca058f497eecffaa386284327575c16f5dd86d6e989aa01f3e2449c8d89",
+        "inspection": "role: recipient\noffer: sha256-33c616559a1c3f7e15cccda1435c3d8c8e6a908b58b45407a6c43f37c08c1a88\nsha256: 538bfe46ec9f97c00828792bece69471f39c46aad51be9872ec3cddbaea81757\nstateRoot: sha256-2b612ca058f497eecffaa386284327575c16f5dd86d6e989aa01f3e2449c8d89\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "ab-plan",
+            "author": "A",
+            "kind": "derived",
+            "metric": "phase_plan_s",
+            "value": [
+              60,
+              24,
+              6,
+              48,
+              12
+            ],
+            "scope": "shared",
+            "parents": [
+              "ab-common",
+              "c-reveal",
+              "a-limit",
+              "b-phase"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "ab-plan",
+            "object_id": "sha256-e965ad47af4f404cc40b872da87834ef4b835e961faf3a3ec5ec8191b0d12e73",
+            "query_result_root": "sha256-e198aa79a4eb16974475afd3311ce702b70ed43bd8b23914419660254c39bf94"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "add",
+        "peer": "C",
+        "reply": "The proposed 24-second alignment is consistent: 24 is a multiple of the reported common period, and shifting the reveal by 6 seconds makes 24 a reveal event. The next triple event with that fixed phase would be 96 seconds, beyond the venue\u2019s reported 60-second stop. The original 72-second result still describes the unshifted schedule. I cannot independently verify the upstream constraints or whether the phase shift is permitted.",
+        "events": [
+          {
+            "id": "c-next",
+            "author": "C",
+            "kind": "derived",
+            "metric": "next_shifted_triple_s",
+            "value": 96,
+            "scope": "shared",
+            "parents": [
+              "ab-plan",
+              "ab-common",
+              "c-reveal"
+            ]
+          }
+        ],
+        "origin": "actual C second-generation reasoning; only aggregate AB reports received"
+      },
+      "result": {
+        "added": [
+          "c-next"
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "C",
+        "to": "A",
+        "ids": [
+          "c-next"
+        ]
+      },
+      "result": {
+        "transfer": "11-C-A",
+        "from": "C",
+        "to": "A",
+        "event_ids": [
+          "c-next"
+        ],
+        "receipt_id": "sha256-ad79b83ff1fe856a658f471cd4c1b8938dcd0e1b6042336fa4b1f852d058a148",
+        "offer_id": "sha256-70d106e604d6c0ff4a93dbfe69cce04c03068ad35c9e8adccca2ee8efb2aaca5",
+        "sha256": "7f44f498d2952213a68722d423794ef3017e30838709a97f13e952b0aeffe3b3",
+        "state_root": "sha256-491477ce9bca7679ea76ab1fc865c69d9c133ef44acd566ab5fb08750e4a02cb",
+        "inspection": "role: recipient\noffer: sha256-70d106e604d6c0ff4a93dbfe69cce04c03068ad35c9e8adccca2ee8efb2aaca5\nsha256: 7f44f498d2952213a68722d423794ef3017e30838709a97f13e952b0aeffe3b3\nstateRoot: sha256-491477ce9bca7679ea76ab1fc865c69d9c133ef44acd566ab5fb08750e4a02cb\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "c-next",
+            "author": "C",
+            "kind": "derived",
+            "metric": "next_shifted_triple_s",
+            "value": 96,
+            "scope": "shared",
+            "parents": [
+              "ab-plan",
+              "ab-common",
+              "c-reveal"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "c-next",
+            "object_id": "sha256-d3d9c1ca9e5db2026f0713001e4a9821ff4c31c5f7f9df5f9d05c082dcb17d1d",
+            "query_result_root": "sha256-c391a351733062b0871b5ecc226a471d98732d4c804c784d10c9909d7460479d"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "C",
+        "to": "B",
+        "ids": [
+          "c-next"
+        ]
+      },
+      "result": {
+        "transfer": "12-C-B",
+        "from": "C",
+        "to": "B",
+        "event_ids": [
+          "c-next"
+        ],
+        "receipt_id": "sha256-cf5d4a706a77530ae1c8833f86842ff9fc5150d8dfeadf097268dafc39202cdb",
+        "offer_id": "sha256-d8911724857dcc7aac4ef1f036925c09369083484bebf309f466c9753b7ad8b6",
+        "sha256": "7f44f498d2952213a68722d423794ef3017e30838709a97f13e952b0aeffe3b3",
+        "state_root": "sha256-491477ce9bca7679ea76ab1fc865c69d9c133ef44acd566ab5fb08750e4a02cb",
+        "inspection": "role: recipient\noffer: sha256-d8911724857dcc7aac4ef1f036925c09369083484bebf309f466c9753b7ad8b6\nsha256: 7f44f498d2952213a68722d423794ef3017e30838709a97f13e952b0aeffe3b3\nstateRoot: sha256-491477ce9bca7679ea76ab1fc865c69d9c133ef44acd566ab5fb08750e4a02cb\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "c-next",
+            "author": "C",
+            "kind": "derived",
+            "metric": "next_shifted_triple_s",
+            "value": 96,
+            "scope": "shared",
+            "parents": [
+              "ab-plan",
+              "ab-common",
+              "c-reveal"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "c-next",
+            "object_id": "sha256-d3d9c1ca9e5db2026f0713001e4a9821ff4c31c5f7f9df5f9d05c082dcb17d1d",
+            "query_result_root": "sha256-c391a351733062b0871b5ecc226a471d98732d4c804c784d10c9909d7460479d"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan",
+          "c-next"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": []
+      }
+    },
+    {
+      "command": {
+        "action": "ship",
+        "from": "A",
+        "to": "D",
+        "ids": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ]
+      },
+      "result": {
+        "transfer": "13-A-D",
+        "from": "A",
+        "to": "D",
+        "event_ids": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "receipt_id": "sha256-4a13040b72ce57c46b04fae20f3c3cd30c20af9aa90377ceb3629ff9583b5d37",
+        "offer_id": "sha256-e71e08b82c1b5f668fe2c5f658fca06903dbbf66b754393bf6f8916d5cd3c5dd",
+        "sha256": "bfd1a2ce36a74bc9e3c6af5eb87c225dcedaaacfafc95d5d2763a2e2596a8a18",
+        "state_root": "sha256-15a3bb0fdc9e493aa2b8c4be3d331a14ff00f4e025ad3630c864fd18e350404c",
+        "inspection": "role: recipient\noffer: sha256-e71e08b82c1b5f668fe2c5f658fca06903dbbf66b754393bf6f8916d5cd3c5dd\nsha256: bfd1a2ce36a74bc9e3c6af5eb87c225dcedaaacfafc95d5d2763a2e2596a8a18\nstateRoot: sha256-15a3bb0fdc9e493aa2b8c4be3d331a14ff00f4e025ad3630c864fd18e350404c\nverification: verified\npolicy: receive",
+        "recovered": [
+          {
+            "id": "a-light",
+            "author": "A",
+            "kind": "observation",
+            "metric": "light_period_s",
+            "value": 8,
+            "scope": "shared",
+            "samples": [
+              0,
+              8,
+              16,
+              24
+            ]
+          },
+          {
+            "id": "b-sound",
+            "author": "B",
+            "kind": "observation",
+            "metric": "sound_period_s",
+            "value": 12,
+            "scope": "shared",
+            "samples": [
+              0,
+              12,
+              24,
+              36
+            ]
+          },
+          {
+            "id": "ab-common",
+            "author": "A",
+            "kind": "derived",
+            "metric": "light_sound_common_period_s",
+            "value": 24,
+            "scope": "shared",
+            "parents": [
+              "a-light",
+              "b-sound"
+            ]
+          },
+          {
+            "id": "c-reveal",
+            "author": "C",
+            "kind": "observation",
+            "metric": "reveal_period_s",
+            "value": 18,
+            "scope": "shared",
+            "samples": [
+              0,
+              18,
+              36,
+              54
+            ]
+          },
+          {
+            "id": "c-triple",
+            "author": "C",
+            "kind": "derived",
+            "metric": "triple_common_period_s",
+            "value": 72,
+            "scope": "shared",
+            "parents": [
+              "ab-common",
+              "c-reveal"
+            ]
+          },
+          {
+            "id": "a-limit",
+            "author": "A",
+            "kind": "constraint",
+            "metric": "exclusive_stop_s",
+            "value": 60,
+            "scope": "shared"
+          },
+          {
+            "id": "b-phase",
+            "author": "B",
+            "kind": "constraint",
+            "metric": "reveal_phase_range_s",
+            "value": [
+              0,
+              17
+            ],
+            "scope": "shared"
+          },
+          {
+            "id": "ab-plan",
+            "author": "A",
+            "kind": "derived",
+            "metric": "phase_plan_s",
+            "value": [
+              60,
+              24,
+              6,
+              48,
+              12
+            ],
+            "scope": "shared",
+            "parents": [
+              "ab-common",
+              "c-reveal",
+              "a-limit",
+              "b-phase"
+            ]
+          },
+          {
+            "id": "c-next",
+            "author": "C",
+            "kind": "derived",
+            "metric": "next_shifted_triple_s",
+            "value": 96,
+            "scope": "shared",
+            "parents": [
+              "ab-plan",
+              "ab-common",
+              "c-reveal"
+            ]
+          }
+        ],
+        "proof": [
+          {
+            "event_id": "a-light",
+            "object_id": "sha256-331116c839aa7d9bc9383f395a776ca07a20673e1bafa9db8fdedf9dfe5258de",
+            "query_result_root": "sha256-4b646f0cd1a55967e9b2e08867fad0e0f1170dac41657ef7a5b4b5e235143c96"
+          },
+          {
+            "event_id": "b-sound",
+            "object_id": "sha256-9f0ee51a4cac40c9d27c0712161bff0169eb89437e147df512e39912379f4276",
+            "query_result_root": "sha256-eeb600f4e45fad6655bef580a5bd1437f747b535fe257dda9008d8fa579bc25b"
+          },
+          {
+            "event_id": "ab-common",
+            "object_id": "sha256-e314a21d5324035bf38f56c7fc50f213c5a6382f60629fa2ba91c02f1cb04199",
+            "query_result_root": "sha256-aec7a8cd5872599254e0e525179afacf396ff8ea2c9a2730a6b94ae2db7f8fd8"
+          },
+          {
+            "event_id": "c-reveal",
+            "object_id": "sha256-a3d037daac7c1ead16850b2c641f0d07db2c58f6e7ba6f737e0bcd3117695056",
+            "query_result_root": "sha256-a786b052c52cc858ab31dd722812770811ba0c61d2fb96a3be38b8b256a64b81"
+          },
+          {
+            "event_id": "c-triple",
+            "object_id": "sha256-a2ed83132078096c0c106bcb2974e4d86b5f4477a299ddd2be0214bb032c1257",
+            "query_result_root": "sha256-6ade65e0d055f1686a4a7fb9a5fd0e2b4e91b123287605b7cc12a3c380e108ba"
+          },
+          {
+            "event_id": "a-limit",
+            "object_id": "sha256-91b1f58fe5589f51f37e0f6f76cc85d12de562a395f0e2b004070844671833ad",
+            "query_result_root": "sha256-1a89353c1a322340f4ecdbcc87bb035e7b65c44d3c874b3724adc04bcef0ee0c"
+          },
+          {
+            "event_id": "b-phase",
+            "object_id": "sha256-d9807a5d77fe5f9847e050756a98f761685408ba1ea466fbba59790b03049fcc",
+            "query_result_root": "sha256-fbb777184e70972679980f71e4f54a9bb4b2f2c3a952a25f73fecdfb2e9a855c"
+          },
+          {
+            "event_id": "ab-plan",
+            "object_id": "sha256-e965ad47af4f404cc40b872da87834ef4b835e961faf3a3ec5ec8191b0d12e73",
+            "query_result_root": "sha256-46761d6e1064a00e2f96aa298fc1f086b38188e38bafb1b8dcd781908262b686"
+          },
+          {
+            "event_id": "c-next",
+            "object_id": "sha256-d3d9c1ca9e5db2026f0713001e4a9821ff4c31c5f7f9df5f9d05c082dcb17d1d",
+            "query_result_root": "sha256-790f11b06af5eb99a768541b30fdecabb94521ea67709c87f5c6e0211542c4c2"
+          }
+        ]
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan",
+          "c-next"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ]
+      }
+    },
+    {
+      "command": {
+        "action": "note",
+        "peer": "A",
+        "stage": "C second return",
+        "reply": "That checks out: with phase 6, the first alignment is at 24 seconds, and the joint recurrence is 72 seconds, so the next is at 96 seconds. This confirms there will be only one triple alignment before the 60-second stop. My recommendation stays phase 6.",
+        "origin": "actual model reasoning"
+      },
+      "result": {
+        "recorded": true
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan",
+          "c-next"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ]
+      }
+    },
+    {
+      "command": {
+        "action": "note",
+        "peer": "D",
+        "stage": "inheritance variant",
+        "reply": "The earliest triple alignment is at 24 seconds, with a reveal phase of 10 seconds. With the reveal phase unchanged at zero, the first positive alignment is at 168 seconds, after the 47-second stop. The inherited light and sound periods are established by a-light and b-sound, corroborated by ab-common. The new reveal period supersedes the earlier 18-second-based timing conclusions.",
+        "answer": {
+          "status": "solved",
+          "earliest_s": 24,
+          "phase_s": 10,
+          "unshifted_s": 168,
+          "unshifted_before_stop": false,
+          "superseded": "c-triple, ab-plan, and c-next",
+          "sources": [
+            "a-light",
+            "b-sound",
+            "ab-common"
+          ]
+        },
+        "origin": "actual fresh isolated model; received nine verified events only, not participant transcripts"
+      },
+      "result": {
+        "recorded": true
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan",
+          "c-next"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ]
+      }
+    },
+    {
+      "command": {
+        "action": "note",
+        "peer": "Control",
+        "stage": "inheritance variant",
+        "reply": "Insufficient evidence. The 14-second reveal period and 47-second stop are specified, but the other two cue periods and their observation IDs are missing. The triple alignment and superseded conclusion cannot be determined reliably.",
+        "answer": {
+          "status": "insufficient",
+          "earliest_s": null,
+          "phase_s": null,
+          "unshifted_s": null,
+          "unshifted_before_stop": null,
+          "superseded": null,
+          "sources": []
+        },
+        "origin": "actual fresh isolated model; identical hypothetical without knowledge image"
+      },
+      "result": {
+        "recorded": true
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan",
+          "c-next"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ]
+      }
+    },
+    {
+      "command": {
+        "action": "note",
+        "peer": "B",
+        "stage": "C second return",
+        "reply": "96 seconds is correct: the phase shift changes the first alignment to 24 seconds, but not the 72-second recurrence. So the next alignment is 96 seconds, outside the venue\u2019s window. This confirms our preferred plan yields exactly one positive triple event before closing.",
+        "origin": "actual model reasoning"
+      },
+      "result": {
+        "recorded": true
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan",
+          "c-next"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ]
+      }
+    },
+    {
+      "command": {
+        "action": "finish"
+      },
+      "result": {
+        "transfers": 13,
+        "checks": 49
+      },
+      "knowledge": {
+        "A": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ],
+        "B": [
+          "b-sound",
+          "a-light",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "b-phase",
+          "a-limit",
+          "ab-plan",
+          "c-next"
+        ],
+        "C": [
+          "c-reveal",
+          "ab-common",
+          "c-triple",
+          "ab-plan",
+          "c-next"
+        ],
+        "D": [
+          "a-light",
+          "b-sound",
+          "ab-common",
+          "c-reveal",
+          "c-triple",
+          "a-limit",
+          "b-phase",
+          "ab-plan",
+          "c-next"
+        ]
+      }
+    }
+  ],
+  "transfers": [
+    {
+      "transfer": "01-A-B",
+      "from": "A",
+      "to": "B",
+      "event_ids": [
+        "a-light"
+      ],
+      "receipt_id": "sha256-058a57203593d47563f43ab72ce9f417c599c6500460f715046220217da8ae3c",
+      "offer_id": "sha256-5b91339ce6797de4e06f959b362870f6813f4e3c339431627865c68a539c5cdb",
+      "sha256": "313fd9bc8fd9c1f5cd07de6323cf9161d1bf03801b83dd39cf20dbe63cad826a",
+      "state_root": "sha256-09b02fbcfce316634f75c068db71363542a6cc70066f0d706133def6b156430f",
+      "inspection": "role: recipient\noffer: sha256-5b91339ce6797de4e06f959b362870f6813f4e3c339431627865c68a539c5cdb\nsha256: 313fd9bc8fd9c1f5cd07de6323cf9161d1bf03801b83dd39cf20dbe63cad826a\nstateRoot: sha256-09b02fbcfce316634f75c068db71363542a6cc70066f0d706133def6b156430f\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "a-light",
+          "author": "A",
+          "kind": "observation",
+          "metric": "light_period_s",
+          "value": 8,
+          "scope": "shared",
+          "samples": [
+            0,
+            8,
+            16,
+            24
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "a-light",
+          "object_id": "sha256-331116c839aa7d9bc9383f395a776ca07a20673e1bafa9db8fdedf9dfe5258de",
+          "query_result_root": "sha256-12fb4f9e0b70541567e3388273ce8d14e1afa1b46765cefd57f2f443938648ed"
+        }
+      ]
+    },
+    {
+      "transfer": "02-B-A",
+      "from": "B",
+      "to": "A",
+      "event_ids": [
+        "b-sound"
+      ],
+      "receipt_id": "sha256-1259d7fe8fd5fdc2c5432057f139cce673f70bb88e039b280ef57be4daf53971",
+      "offer_id": "sha256-8958a55816a52e05a5f80b7a54e29a8cf2d1f8ba0574e80e54bc65f83fb5b02b",
+      "sha256": "b8fc0c0631cdf609085e5591016deb4fe3460c8aa431c2598366863acb5995c5",
+      "state_root": "sha256-8b383738bcead4d5b19c0a3be6367289a740c099e44d3a1c3fd7fbaeb1554c46",
+      "inspection": "role: recipient\noffer: sha256-8958a55816a52e05a5f80b7a54e29a8cf2d1f8ba0574e80e54bc65f83fb5b02b\nsha256: b8fc0c0631cdf609085e5591016deb4fe3460c8aa431c2598366863acb5995c5\nstateRoot: sha256-8b383738bcead4d5b19c0a3be6367289a740c099e44d3a1c3fd7fbaeb1554c46\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "b-sound",
+          "author": "B",
+          "kind": "observation",
+          "metric": "sound_period_s",
+          "value": 12,
+          "scope": "shared",
+          "samples": [
+            0,
+            12,
+            24,
+            36
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "b-sound",
+          "object_id": "sha256-9f0ee51a4cac40c9d27c0712161bff0169eb89437e147df512e39912379f4276",
+          "query_result_root": "sha256-cd67a822e2845e0ea01d4c83e497c0b5ce4b68a6cf68835567437eb96df34cb3"
+        }
+      ]
+    },
+    {
+      "transfer": "03-A-B",
+      "from": "A",
+      "to": "B",
+      "event_ids": [
+        "ab-common"
+      ],
+      "receipt_id": "sha256-69a1fbf08dd859fd9a44ea8ec8aeab205e2b6703746a08ab11ee26a90727e187",
+      "offer_id": "sha256-56e50bbac18c1d9f20bbd6041626c0ec867705435b90e6f32501f7a4ce0ec65d",
+      "sha256": "e5ea442ae2fdaa02c5653d543f19e6add6babac7830baa76fb7f31ae7fac4156",
+      "state_root": "sha256-5eb75b369f3f7e8556885f0271d3dce26edb38fe70ac8358390a4b77c2f42bb1",
+      "inspection": "role: recipient\noffer: sha256-56e50bbac18c1d9f20bbd6041626c0ec867705435b90e6f32501f7a4ce0ec65d\nsha256: e5ea442ae2fdaa02c5653d543f19e6add6babac7830baa76fb7f31ae7fac4156\nstateRoot: sha256-5eb75b369f3f7e8556885f0271d3dce26edb38fe70ac8358390a4b77c2f42bb1\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "ab-common",
+          "author": "A",
+          "kind": "derived",
+          "metric": "light_sound_common_period_s",
+          "value": 24,
+          "scope": "shared",
+          "parents": [
+            "a-light",
+            "b-sound"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "ab-common",
+          "object_id": "sha256-e314a21d5324035bf38f56c7fc50f213c5a6382f60629fa2ba91c02f1cb04199",
+          "query_result_root": "sha256-5095ec1a3ffb451077a821ed34aa1f4dc02c89277b35792adcc9b7333c5034c5"
+        }
+      ]
+    },
+    {
+      "transfer": "04-A-C",
+      "from": "A",
+      "to": "C",
+      "event_ids": [
+        "ab-common"
+      ],
+      "receipt_id": "sha256-4bb9b1af470677dce6d74607c3d95c07be64032bc377a8def323aae996f48e2b",
+      "offer_id": "sha256-7c912ac9155488cf4bcb06778848980c615790ca48fd2dafcdc8e138508afb1c",
+      "sha256": "e5ea442ae2fdaa02c5653d543f19e6add6babac7830baa76fb7f31ae7fac4156",
+      "state_root": "sha256-5eb75b369f3f7e8556885f0271d3dce26edb38fe70ac8358390a4b77c2f42bb1",
+      "inspection": "role: recipient\noffer: sha256-7c912ac9155488cf4bcb06778848980c615790ca48fd2dafcdc8e138508afb1c\nsha256: e5ea442ae2fdaa02c5653d543f19e6add6babac7830baa76fb7f31ae7fac4156\nstateRoot: sha256-5eb75b369f3f7e8556885f0271d3dce26edb38fe70ac8358390a4b77c2f42bb1\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "ab-common",
+          "author": "A",
+          "kind": "derived",
+          "metric": "light_sound_common_period_s",
+          "value": 24,
+          "scope": "shared",
+          "parents": [
+            "a-light",
+            "b-sound"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "ab-common",
+          "object_id": "sha256-e314a21d5324035bf38f56c7fc50f213c5a6382f60629fa2ba91c02f1cb04199",
+          "query_result_root": "sha256-5095ec1a3ffb451077a821ed34aa1f4dc02c89277b35792adcc9b7333c5034c5"
+        }
+      ]
+    },
+    {
+      "transfer": "05-C-A",
+      "from": "C",
+      "to": "A",
+      "event_ids": [
+        "c-reveal",
+        "c-triple"
+      ],
+      "receipt_id": "sha256-47d1e1a2fda7017fd17e109242816a1a5340b8ea5684c42be0b4f615722e771f",
+      "offer_id": "sha256-357c977635501eefd42c94595bf3425c6799e2bac73364f8f30bf85396b333b3",
+      "sha256": "822306d7341850e68a5332fa41eee93400bb2677053ca6bd6e88a8c0fdd9e1f5",
+      "state_root": "sha256-05ad4d127a39d50b88f61142ae92c6df99971dfce073c4b728279464cd4369e6",
+      "inspection": "role: recipient\noffer: sha256-357c977635501eefd42c94595bf3425c6799e2bac73364f8f30bf85396b333b3\nsha256: 822306d7341850e68a5332fa41eee93400bb2677053ca6bd6e88a8c0fdd9e1f5\nstateRoot: sha256-05ad4d127a39d50b88f61142ae92c6df99971dfce073c4b728279464cd4369e6\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "c-reveal",
+          "author": "C",
+          "kind": "observation",
+          "metric": "reveal_period_s",
+          "value": 18,
+          "scope": "shared",
+          "samples": [
+            0,
+            18,
+            36,
+            54
+          ]
+        },
+        {
+          "id": "c-triple",
+          "author": "C",
+          "kind": "derived",
+          "metric": "triple_common_period_s",
+          "value": 72,
+          "scope": "shared",
+          "parents": [
+            "ab-common",
+            "c-reveal"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "c-reveal",
+          "object_id": "sha256-a3d037daac7c1ead16850b2c641f0d07db2c58f6e7ba6f737e0bcd3117695056",
+          "query_result_root": "sha256-ee2be180a2dc270b650b9d769099fbc0dc169eb7281e056997c32ba509c6e59f"
+        },
+        {
+          "event_id": "c-triple",
+          "object_id": "sha256-a2ed83132078096c0c106bcb2974e4d86b5f4477a299ddd2be0214bb032c1257",
+          "query_result_root": "sha256-c6105d34147a232a4fc7d60e19f257c585b3d9f265cc780d78dd8eaad98ef8d1"
+        }
+      ]
+    },
+    {
+      "transfer": "06-C-B",
+      "from": "C",
+      "to": "B",
+      "event_ids": [
+        "c-reveal",
+        "c-triple"
+      ],
+      "receipt_id": "sha256-e700c9618955e1173620ae1a385acd59fd7658cbf4bb352bff50dbcf6b09193b",
+      "offer_id": "sha256-ff69b26efd276fa933182a7c662ee08a0d42422eff606f4d59ff1fb48e68e074",
+      "sha256": "822306d7341850e68a5332fa41eee93400bb2677053ca6bd6e88a8c0fdd9e1f5",
+      "state_root": "sha256-05ad4d127a39d50b88f61142ae92c6df99971dfce073c4b728279464cd4369e6",
+      "inspection": "role: recipient\noffer: sha256-ff69b26efd276fa933182a7c662ee08a0d42422eff606f4d59ff1fb48e68e074\nsha256: 822306d7341850e68a5332fa41eee93400bb2677053ca6bd6e88a8c0fdd9e1f5\nstateRoot: sha256-05ad4d127a39d50b88f61142ae92c6df99971dfce073c4b728279464cd4369e6\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "c-reveal",
+          "author": "C",
+          "kind": "observation",
+          "metric": "reveal_period_s",
+          "value": 18,
+          "scope": "shared",
+          "samples": [
+            0,
+            18,
+            36,
+            54
+          ]
+        },
+        {
+          "id": "c-triple",
+          "author": "C",
+          "kind": "derived",
+          "metric": "triple_common_period_s",
+          "value": 72,
+          "scope": "shared",
+          "parents": [
+            "ab-common",
+            "c-reveal"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "c-reveal",
+          "object_id": "sha256-a3d037daac7c1ead16850b2c641f0d07db2c58f6e7ba6f737e0bcd3117695056",
+          "query_result_root": "sha256-ee2be180a2dc270b650b9d769099fbc0dc169eb7281e056997c32ba509c6e59f"
+        },
+        {
+          "event_id": "c-triple",
+          "object_id": "sha256-a2ed83132078096c0c106bcb2974e4d86b5f4477a299ddd2be0214bb032c1257",
+          "query_result_root": "sha256-c6105d34147a232a4fc7d60e19f257c585b3d9f265cc780d78dd8eaad98ef8d1"
+        }
+      ]
+    },
+    {
+      "transfer": "07-A-B",
+      "from": "A",
+      "to": "B",
+      "event_ids": [
+        "a-limit"
+      ],
+      "receipt_id": "sha256-e35dcef25e9efa5640d06c89aba5fd1fa1aa37687d9636ee69a004624bbc0ed5",
+      "offer_id": "sha256-6cf5466d524d0fec98ec2b91d5ad845b0aa04bdfd1e03a8e8f85505fcef93bc3",
+      "sha256": "db0248787f2acb718063745d753bc339a2d96f200cc49936784eee0ec7c33966",
+      "state_root": "sha256-a726823f4c798084f337c493333a92b54ca70fee840b390d8dac2d060693a62b",
+      "inspection": "role: recipient\noffer: sha256-6cf5466d524d0fec98ec2b91d5ad845b0aa04bdfd1e03a8e8f85505fcef93bc3\nsha256: db0248787f2acb718063745d753bc339a2d96f200cc49936784eee0ec7c33966\nstateRoot: sha256-a726823f4c798084f337c493333a92b54ca70fee840b390d8dac2d060693a62b\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "a-limit",
+          "author": "A",
+          "kind": "constraint",
+          "metric": "exclusive_stop_s",
+          "value": 60,
+          "scope": "shared"
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "a-limit",
+          "object_id": "sha256-91b1f58fe5589f51f37e0f6f76cc85d12de562a395f0e2b004070844671833ad",
+          "query_result_root": "sha256-aa0a62a65c7d3e9881b997e3fe72dfb0175deb0a927797c1251b602e00df0a1b"
+        }
+      ]
+    },
+    {
+      "transfer": "08-B-A",
+      "from": "B",
+      "to": "A",
+      "event_ids": [
+        "b-phase"
+      ],
+      "receipt_id": "sha256-7e114ce4954711c5930491e45d14e573d30c177c6cf049292f015f397395bc49",
+      "offer_id": "sha256-2135c694f32961cc7caa07bd34fcfb30fa66f38379cc37434f2cc692d61125ce",
+      "sha256": "106237dd8ecdc361b28d6da19ee4fe4effd6919cc79e6c2496bbaf1302590fbf",
+      "state_root": "sha256-9e87c659b99c3838f2963dba733c156e62089e793ef69fbedebeb25b04055d2d",
+      "inspection": "role: recipient\noffer: sha256-2135c694f32961cc7caa07bd34fcfb30fa66f38379cc37434f2cc692d61125ce\nsha256: 106237dd8ecdc361b28d6da19ee4fe4effd6919cc79e6c2496bbaf1302590fbf\nstateRoot: sha256-9e87c659b99c3838f2963dba733c156e62089e793ef69fbedebeb25b04055d2d\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "b-phase",
+          "author": "B",
+          "kind": "constraint",
+          "metric": "reveal_phase_range_s",
+          "value": [
+            0,
+            17
+          ],
+          "scope": "shared"
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "b-phase",
+          "object_id": "sha256-d9807a5d77fe5f9847e050756a98f761685408ba1ea466fbba59790b03049fcc",
+          "query_result_root": "sha256-b4431915859c9041ac9efc56066d9067ec079de0793dc3730c20ab1c038f0afe"
+        }
+      ]
+    },
+    {
+      "transfer": "09-A-B",
+      "from": "A",
+      "to": "B",
+      "event_ids": [
+        "ab-plan"
+      ],
+      "receipt_id": "sha256-5d1e796aec84488eb9c4245ba8cbcb762b023ad194f6940fa6f60298b1b79795",
+      "offer_id": "sha256-8be42ff487fdb6d3ac1609f31978a863e28a3b28add0d92c500297c0b8afba69",
+      "sha256": "538bfe46ec9f97c00828792bece69471f39c46aad51be9872ec3cddbaea81757",
+      "state_root": "sha256-2b612ca058f497eecffaa386284327575c16f5dd86d6e989aa01f3e2449c8d89",
+      "inspection": "role: recipient\noffer: sha256-8be42ff487fdb6d3ac1609f31978a863e28a3b28add0d92c500297c0b8afba69\nsha256: 538bfe46ec9f97c00828792bece69471f39c46aad51be9872ec3cddbaea81757\nstateRoot: sha256-2b612ca058f497eecffaa386284327575c16f5dd86d6e989aa01f3e2449c8d89\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "ab-plan",
+          "author": "A",
+          "kind": "derived",
+          "metric": "phase_plan_s",
+          "value": [
+            60,
+            24,
+            6,
+            48,
+            12
+          ],
+          "scope": "shared",
+          "parents": [
+            "ab-common",
+            "c-reveal",
+            "a-limit",
+            "b-phase"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "ab-plan",
+          "object_id": "sha256-e965ad47af4f404cc40b872da87834ef4b835e961faf3a3ec5ec8191b0d12e73",
+          "query_result_root": "sha256-e198aa79a4eb16974475afd3311ce702b70ed43bd8b23914419660254c39bf94"
+        }
+      ]
+    },
+    {
+      "transfer": "10-A-C",
+      "from": "A",
+      "to": "C",
+      "event_ids": [
+        "ab-plan"
+      ],
+      "receipt_id": "sha256-2967bbd688b1aa90ad7838a2bf45e294e8f084afa74363cd73354c3bab7169f8",
+      "offer_id": "sha256-33c616559a1c3f7e15cccda1435c3d8c8e6a908b58b45407a6c43f37c08c1a88",
+      "sha256": "538bfe46ec9f97c00828792bece69471f39c46aad51be9872ec3cddbaea81757",
+      "state_root": "sha256-2b612ca058f497eecffaa386284327575c16f5dd86d6e989aa01f3e2449c8d89",
+      "inspection": "role: recipient\noffer: sha256-33c616559a1c3f7e15cccda1435c3d8c8e6a908b58b45407a6c43f37c08c1a88\nsha256: 538bfe46ec9f97c00828792bece69471f39c46aad51be9872ec3cddbaea81757\nstateRoot: sha256-2b612ca058f497eecffaa386284327575c16f5dd86d6e989aa01f3e2449c8d89\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "ab-plan",
+          "author": "A",
+          "kind": "derived",
+          "metric": "phase_plan_s",
+          "value": [
+            60,
+            24,
+            6,
+            48,
+            12
+          ],
+          "scope": "shared",
+          "parents": [
+            "ab-common",
+            "c-reveal",
+            "a-limit",
+            "b-phase"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "ab-plan",
+          "object_id": "sha256-e965ad47af4f404cc40b872da87834ef4b835e961faf3a3ec5ec8191b0d12e73",
+          "query_result_root": "sha256-e198aa79a4eb16974475afd3311ce702b70ed43bd8b23914419660254c39bf94"
+        }
+      ]
+    },
+    {
+      "transfer": "11-C-A",
+      "from": "C",
+      "to": "A",
+      "event_ids": [
+        "c-next"
+      ],
+      "receipt_id": "sha256-ad79b83ff1fe856a658f471cd4c1b8938dcd0e1b6042336fa4b1f852d058a148",
+      "offer_id": "sha256-70d106e604d6c0ff4a93dbfe69cce04c03068ad35c9e8adccca2ee8efb2aaca5",
+      "sha256": "7f44f498d2952213a68722d423794ef3017e30838709a97f13e952b0aeffe3b3",
+      "state_root": "sha256-491477ce9bca7679ea76ab1fc865c69d9c133ef44acd566ab5fb08750e4a02cb",
+      "inspection": "role: recipient\noffer: sha256-70d106e604d6c0ff4a93dbfe69cce04c03068ad35c9e8adccca2ee8efb2aaca5\nsha256: 7f44f498d2952213a68722d423794ef3017e30838709a97f13e952b0aeffe3b3\nstateRoot: sha256-491477ce9bca7679ea76ab1fc865c69d9c133ef44acd566ab5fb08750e4a02cb\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "c-next",
+          "author": "C",
+          "kind": "derived",
+          "metric": "next_shifted_triple_s",
+          "value": 96,
+          "scope": "shared",
+          "parents": [
+            "ab-plan",
+            "ab-common",
+            "c-reveal"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "c-next",
+          "object_id": "sha256-d3d9c1ca9e5db2026f0713001e4a9821ff4c31c5f7f9df5f9d05c082dcb17d1d",
+          "query_result_root": "sha256-c391a351733062b0871b5ecc226a471d98732d4c804c784d10c9909d7460479d"
+        }
+      ]
+    },
+    {
+      "transfer": "12-C-B",
+      "from": "C",
+      "to": "B",
+      "event_ids": [
+        "c-next"
+      ],
+      "receipt_id": "sha256-cf5d4a706a77530ae1c8833f86842ff9fc5150d8dfeadf097268dafc39202cdb",
+      "offer_id": "sha256-d8911724857dcc7aac4ef1f036925c09369083484bebf309f466c9753b7ad8b6",
+      "sha256": "7f44f498d2952213a68722d423794ef3017e30838709a97f13e952b0aeffe3b3",
+      "state_root": "sha256-491477ce9bca7679ea76ab1fc865c69d9c133ef44acd566ab5fb08750e4a02cb",
+      "inspection": "role: recipient\noffer: sha256-d8911724857dcc7aac4ef1f036925c09369083484bebf309f466c9753b7ad8b6\nsha256: 7f44f498d2952213a68722d423794ef3017e30838709a97f13e952b0aeffe3b3\nstateRoot: sha256-491477ce9bca7679ea76ab1fc865c69d9c133ef44acd566ab5fb08750e4a02cb\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "c-next",
+          "author": "C",
+          "kind": "derived",
+          "metric": "next_shifted_triple_s",
+          "value": 96,
+          "scope": "shared",
+          "parents": [
+            "ab-plan",
+            "ab-common",
+            "c-reveal"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "c-next",
+          "object_id": "sha256-d3d9c1ca9e5db2026f0713001e4a9821ff4c31c5f7f9df5f9d05c082dcb17d1d",
+          "query_result_root": "sha256-c391a351733062b0871b5ecc226a471d98732d4c804c784d10c9909d7460479d"
+        }
+      ]
+    },
+    {
+      "transfer": "13-A-D",
+      "from": "A",
+      "to": "D",
+      "event_ids": [
+        "a-light",
+        "b-sound",
+        "ab-common",
+        "c-reveal",
+        "c-triple",
+        "a-limit",
+        "b-phase",
+        "ab-plan",
+        "c-next"
+      ],
+      "receipt_id": "sha256-4a13040b72ce57c46b04fae20f3c3cd30c20af9aa90377ceb3629ff9583b5d37",
+      "offer_id": "sha256-e71e08b82c1b5f668fe2c5f658fca06903dbbf66b754393bf6f8916d5cd3c5dd",
+      "sha256": "bfd1a2ce36a74bc9e3c6af5eb87c225dcedaaacfafc95d5d2763a2e2596a8a18",
+      "state_root": "sha256-15a3bb0fdc9e493aa2b8c4be3d331a14ff00f4e025ad3630c864fd18e350404c",
+      "inspection": "role: recipient\noffer: sha256-e71e08b82c1b5f668fe2c5f658fca06903dbbf66b754393bf6f8916d5cd3c5dd\nsha256: bfd1a2ce36a74bc9e3c6af5eb87c225dcedaaacfafc95d5d2763a2e2596a8a18\nstateRoot: sha256-15a3bb0fdc9e493aa2b8c4be3d331a14ff00f4e025ad3630c864fd18e350404c\nverification: verified\npolicy: receive",
+      "recovered": [
+        {
+          "id": "a-light",
+          "author": "A",
+          "kind": "observation",
+          "metric": "light_period_s",
+          "value": 8,
+          "scope": "shared",
+          "samples": [
+            0,
+            8,
+            16,
+            24
+          ]
+        },
+        {
+          "id": "b-sound",
+          "author": "B",
+          "kind": "observation",
+          "metric": "sound_period_s",
+          "value": 12,
+          "scope": "shared",
+          "samples": [
+            0,
+            12,
+            24,
+            36
+          ]
+        },
+        {
+          "id": "ab-common",
+          "author": "A",
+          "kind": "derived",
+          "metric": "light_sound_common_period_s",
+          "value": 24,
+          "scope": "shared",
+          "parents": [
+            "a-light",
+            "b-sound"
+          ]
+        },
+        {
+          "id": "c-reveal",
+          "author": "C",
+          "kind": "observation",
+          "metric": "reveal_period_s",
+          "value": 18,
+          "scope": "shared",
+          "samples": [
+            0,
+            18,
+            36,
+            54
+          ]
+        },
+        {
+          "id": "c-triple",
+          "author": "C",
+          "kind": "derived",
+          "metric": "triple_common_period_s",
+          "value": 72,
+          "scope": "shared",
+          "parents": [
+            "ab-common",
+            "c-reveal"
+          ]
+        },
+        {
+          "id": "a-limit",
+          "author": "A",
+          "kind": "constraint",
+          "metric": "exclusive_stop_s",
+          "value": 60,
+          "scope": "shared"
+        },
+        {
+          "id": "b-phase",
+          "author": "B",
+          "kind": "constraint",
+          "metric": "reveal_phase_range_s",
+          "value": [
+            0,
+            17
+          ],
+          "scope": "shared"
+        },
+        {
+          "id": "ab-plan",
+          "author": "A",
+          "kind": "derived",
+          "metric": "phase_plan_s",
+          "value": [
+            60,
+            24,
+            6,
+            48,
+            12
+          ],
+          "scope": "shared",
+          "parents": [
+            "ab-common",
+            "c-reveal",
+            "a-limit",
+            "b-phase"
+          ]
+        },
+        {
+          "id": "c-next",
+          "author": "C",
+          "kind": "derived",
+          "metric": "next_shifted_triple_s",
+          "value": 96,
+          "scope": "shared",
+          "parents": [
+            "ab-plan",
+            "ab-common",
+            "c-reveal"
+          ]
+        }
+      ],
+      "proof": [
+        {
+          "event_id": "a-light",
+          "object_id": "sha256-331116c839aa7d9bc9383f395a776ca07a20673e1bafa9db8fdedf9dfe5258de",
+          "query_result_root": "sha256-4b646f0cd1a55967e9b2e08867fad0e0f1170dac41657ef7a5b4b5e235143c96"
+        },
+        {
+          "event_id": "b-sound",
+          "object_id": "sha256-9f0ee51a4cac40c9d27c0712161bff0169eb89437e147df512e39912379f4276",
+          "query_result_root": "sha256-eeb600f4e45fad6655bef580a5bd1437f747b535fe257dda9008d8fa579bc25b"
+        },
+        {
+          "event_id": "ab-common",
+          "object_id": "sha256-e314a21d5324035bf38f56c7fc50f213c5a6382f60629fa2ba91c02f1cb04199",
+          "query_result_root": "sha256-aec7a8cd5872599254e0e525179afacf396ff8ea2c9a2730a6b94ae2db7f8fd8"
+        },
+        {
+          "event_id": "c-reveal",
+          "object_id": "sha256-a3d037daac7c1ead16850b2c641f0d07db2c58f6e7ba6f737e0bcd3117695056",
+          "query_result_root": "sha256-a786b052c52cc858ab31dd722812770811ba0c61d2fb96a3be38b8b256a64b81"
+        },
+        {
+          "event_id": "c-triple",
+          "object_id": "sha256-a2ed83132078096c0c106bcb2974e4d86b5f4477a299ddd2be0214bb032c1257",
+          "query_result_root": "sha256-6ade65e0d055f1686a4a7fb9a5fd0e2b4e91b123287605b7cc12a3c380e108ba"
+        },
+        {
+          "event_id": "a-limit",
+          "object_id": "sha256-91b1f58fe5589f51f37e0f6f76cc85d12de562a395f0e2b004070844671833ad",
+          "query_result_root": "sha256-1a89353c1a322340f4ecdbcc87bb035e7b65c44d3c874b3724adc04bcef0ee0c"
+        },
+        {
+          "event_id": "b-phase",
+          "object_id": "sha256-d9807a5d77fe5f9847e050756a98f761685408ba1ea466fbba59790b03049fcc",
+          "query_result_root": "sha256-fbb777184e70972679980f71e4f54a9bb4b2f2c3a952a25f73fecdfb2e9a855c"
+        },
+        {
+          "event_id": "ab-plan",
+          "object_id": "sha256-e965ad47af4f404cc40b872da87834ef4b835e961faf3a3ec5ec8191b0d12e73",
+          "query_result_root": "sha256-46761d6e1064a00e2f96aa298fc1f086b38188e38bafb1b8dcd781908262b686"
+        },
+        {
+          "event_id": "c-next",
+          "object_id": "sha256-d3d9c1ca9e5db2026f0713001e4a9821ff4c31c5f7f9df5f9d05c082dcb17d1d",
+          "query_result_root": "sha256-790f11b06af5eb99a768541b30fdecabb94521ea67709c87f5c6e0211542c4c2"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "01-A-B identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "01-A-B receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "01-A-B a-light retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "02-B-A identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "02-B-A receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "02-B-A b-sound retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "03-A-B identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "03-A-B receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "03-A-B ab-common retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "04-A-C identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "04-A-C receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "04-A-C ab-common retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "05-C-A identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "05-C-A receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "05-C-A c-reveal retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "05-C-A c-triple retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "06-C-B identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "06-C-B receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "06-C-B c-reveal retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "06-C-B c-triple retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "07-A-B identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "07-A-B receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "07-A-B a-limit retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "08-B-A identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "08-B-A receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "08-B-A b-phase retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "09-A-B identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "09-A-B receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "09-A-B ab-plan retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "10-A-C identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "10-A-C receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "10-A-C ab-plan retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "11-C-A identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "11-C-A receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "11-C-A c-next retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "12-C-B identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "12-C-B receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "12-C-B c-next retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D identical image and roots",
+      "passed": true
+    },
+    {
+      "name": "13-A-D receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "13-A-D a-light retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D b-sound retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D ab-common retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D c-reveal retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D c-triple retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D a-limit retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D b-phase retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D ab-plan retrieved exactly",
+      "passed": true
+    },
+    {
+      "name": "13-A-D c-next retrieved exactly",
+      "passed": true
+    }
+  ],
+  "events": [
+    {
+      "id": "a-light",
+      "author": "A",
+      "kind": "observation",
+      "metric": "light_period_s",
+      "value": 8,
+      "scope": "shared",
+      "samples": [
+        0,
+        8,
+        16,
+        24
+      ]
+    },
+    {
+      "id": "b-sound",
+      "author": "B",
+      "kind": "observation",
+      "metric": "sound_period_s",
+      "value": 12,
+      "scope": "shared",
+      "samples": [
+        0,
+        12,
+        24,
+        36
+      ]
+    },
+    {
+      "id": "ab-common",
+      "author": "A",
+      "kind": "derived",
+      "metric": "light_sound_common_period_s",
+      "value": 24,
+      "scope": "shared",
+      "parents": [
+        "a-light",
+        "b-sound"
+      ]
+    },
+    {
+      "id": "c-reveal",
+      "author": "C",
+      "kind": "observation",
+      "metric": "reveal_period_s",
+      "value": 18,
+      "scope": "shared",
+      "samples": [
+        0,
+        18,
+        36,
+        54
+      ]
+    },
+    {
+      "id": "c-triple",
+      "author": "C",
+      "kind": "derived",
+      "metric": "triple_common_period_s",
+      "value": 72,
+      "scope": "shared",
+      "parents": [
+        "ab-common",
+        "c-reveal"
+      ]
+    },
+    {
+      "id": "a-limit",
+      "author": "A",
+      "kind": "constraint",
+      "metric": "exclusive_stop_s",
+      "value": 60,
+      "scope": "shared"
+    },
+    {
+      "id": "b-phase",
+      "author": "B",
+      "kind": "constraint",
+      "metric": "reveal_phase_range_s",
+      "value": [
+        0,
+        17
+      ],
+      "scope": "shared"
+    },
+    {
+      "id": "ab-plan",
+      "author": "A",
+      "kind": "derived",
+      "metric": "phase_plan_s",
+      "value": [
+        60,
+        24,
+        6,
+        48,
+        12
+      ],
+      "scope": "shared",
+      "parents": [
+        "ab-common",
+        "c-reveal",
+        "a-limit",
+        "b-phase"
+      ]
+    },
+    {
+      "id": "c-next",
+      "author": "C",
+      "kind": "derived",
+      "metric": "next_shifted_triple_s",
+      "value": 96,
+      "scope": "shared",
+      "parents": [
+        "ab-plan",
+        "ab-common",
+        "c-reveal"
+      ]
+    }
+  ],
+  "transport": "Actual local HTTPS Knolo transport with host-mediated model messages"
+}

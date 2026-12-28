@@ -1,0 +1,24 @@
+{
+  "keys": [
+    {
+      "principal": "A",
+      "keyId": "A-demo",
+      "publicKey": "IlcMpAGFWuEoniFCn47HaxxIJSPM/vRlhcdrruhW1XQ="
+    },
+    {
+      "principal": "B",
+      "keyId": "B-demo",
+      "publicKey": "pR+5/Si3z1D2zoUrUWpbFLQiq3nIgHSuTmso3aO9pFk="
+    },
+    {
+      "principal": "C",
+      "keyId": "C-demo",
+      "publicKey": "qtvM+BsGS9jAqALJrkH2kPUALizE+/l/QwOrc1ZtDqA="
+    },
+    {
+      "principal": "D",
+      "keyId": "D-demo",
+      "publicKey": "r32qcorpPC2CBgQ3yOYycwKTh1qTZISYP03K3gRkQ5o="
+    }
+  ]
+}
