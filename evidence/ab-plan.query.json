@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-0c354d48e6aa3441dc43f28e41520491d22de648b1d75721eed99397ac450154",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-ab-plan/SKILL.md\nlocator: lines 1-5\n\n---\nname: pf-ab-plan\ndescription: Peer Field synthetic event PFNODEABPLAN; retrieve this exact handoff evidence, not a physical measurement.\n---",
+      "start": 0,
+      "end": 199,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-ca2e363268fe75148f21f904fa4592476eea5da5b10370c6a938f44854a920ec",
+      "resultRoot": "sha256-9844fc1fa5154723f10bbe17d2b7f61545b70028c2e6e0427590b12178e53102",
+      "receiptId": "qr_76d2956194f345f6a5bfa044",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-372c3b0c2ed4fbfc080a683b24093ebc70bffea4a2639966568ac8e71d13ca82",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-ab-plan/SKILL.md\nlocator: lines 6-9\n\n# PFNODEABPLAN\n\nEVENT_JSON={\"id\":\"ab-plan\",\"author\":\"A\",\"kind\":\"derived\",\"metric\":\"phase_plan_s\",\"value\":[60,24,6,48,12],\"scope\":\"shared\",\"parents\":[\"ab-common\",\"c-reveal\",\"a-limit\",\"b-phase\"]}",
+      "start": 0,
+      "end": 248,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-ca2e363268fe75148f21f904fa4592476eea5da5b10370c6a938f44854a920ec",
+      "resultRoot": "sha256-9844fc1fa5154723f10bbe17d2b7f61545b70028c2e6e0427590b12178e53102",
+      "receiptId": "qr_76d2956194f345f6a5bfa044",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_76d2956194f345f6a5bfa044",
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-ca2e363268fe75148f21f904fa4592476eea5da5b10370c6a938f44854a920ec",
+      "resultRoot": "sha256-9844fc1fa5154723f10bbe17d2b7f61545b70028c2e6e0427590b12178e53102",
+      "match": "all"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "pin": "06e6fe0094745ad0b62dc7d7d580a3eee85924479cb1d874de8133a39e46cb0b",
+  "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+  "inheritedImageSha256": "bfd1a2ce36a74bc9e3c6af5eb87c225dcedaaacfafc95d5d2763a2e2596a8a18",
+  "inheritedStateRoot": "sha256-15a3bb0fdc9e493aa2b8c4be3d331a14ff00f4e025ad3630c864fd18e350404c",
+  "eventsRequeried": 9,
+  "receiptBundles": 10,
+  "liveRanges": 20,
+  "proof": [
+    {
+      "id": "a-light",
+      "query": "PFNODEALIGHT",
+      "receiptId": "qr_8855a1a4a39c45ab8af84f84",
+      "bundleSha256": "sha256-1bad419c5705d3b14b49be5f3243cffe2593806fe47b5be74bf00ed071dbc5da",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "b-sound",
+      "query": "PFNODEBSOUND",
+      "receiptId": "qr_a764d5e99e5a4e5cb764c10c",
+      "bundleSha256": "sha256-da6b3022351baf2fb7db514702f75b6062ecfa5163dc0ec8b328c443f87ba675",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "ab-common",
+      "query": "PFNODEABCOMMON",
+      "receiptId": "qr_ee14203c84594114bd038dd3",
+      "bundleSha256": "sha256-94282808b4d98f6151c9c4b7e1e13f64653cde58c565e9cbec89028dd5d371b7",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "c-reveal",
+      "query": "PFNODECREVEAL",
+      "receiptId": "qr_b156e4a9eaab4ff1a7502707",
+      "bundleSha256": "sha256-3f9a56843f6935e7c391960395fbff3b196468b240ae99d2a6137ea8976d558e",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "c-triple",
+      "query": "PFNODECTRIPLE",
+      "receiptId": "qr_58c4f5b5dc664827a111f2c5",
+      "bundleSha256": "sha256-58773e34128c81e5caadd97c6f76259f6066dc163c88b7666bd7dc6eef83f2a3",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "a-limit",
+      "query": "PFNODEALIMIT",
+      "receiptId": "qr_852c3626d0314de9b6303f68",
+      "bundleSha256": "sha256-859be4d8eea12a9b3c76aaa7ef22fa782017fbebc23b548bfbd4d62170532735",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "b-phase",
+      "query": "PFNODEBPHASE",
+      "receiptId": "qr_f45e3862cd6a4def9ee80670",
+      "bundleSha256": "sha256-612b3c32c51478d85b67bab2f9d9d209fb1cd22cba6a66436d0660e7b7b09210",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "ab-plan",
+      "query": "PFNODEABPLAN",
+      "receiptId": "qr_76d2956194f345f6a5bfa044",
+      "bundleSha256": "sha256-594f3d94ba0deb196d122690609aa925dba88a9c530e3b8f87e1bc14cdc70b0c",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "c-next",
+      "query": "PFNODECNEXT",
+      "receiptId": "qr_ae5706704dda4f2aafde0401",
+      "bundleSha256": "sha256-56a27b81b448c39a3248fa6d4df72c753d3d73fab0a840e3a9c8522040e6f16f",
+      "verifiedRanges": 2
+    },
+    {
+      "id": "handoff",
+      "query": "PFHANDOFF",
+      "receiptId": "qr_af88af9ee8e74720bf372c7e",
+      "bundleSha256": "sha256-a4bb04b55b8c1623985d25677af6c61066e14ef3dc8d159d3fca63de8b9b1766",
+      "verifiedRanges": 2
+    }
+  ]
+}

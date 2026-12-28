@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-4c5562e97f7748f20964fa74a9956154e9808f264f5186c0d0e8c71c8871469a",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-handoff/SKILL.md\nlocator: lines 6-14\n\n# PFHANDOFF\n\n1. Transfer only explicitly shared event records. Preserve stable identifiers, source assumptions and time context. Never infer a missing parent from an opaque identifier.\n2. Verify the image pin and portable receipt, retrieve the exact cited span, then check the event semantics independently.\n3. A derivation must name its parents. In a local lens, open only parents actually available. If raw inputs are withheld, mark the result as conditional on the received summary.\n4. Retain conflicting observations and old conclusions with their prior assumptions; do not silently overwrite or select the most recent claim.\n5. A fresh receiver should state what the inherited material supports, what new assumptions changed, and which earlier conclusions no longer apply. If evidence is missing, abstain.\n6. Transport and receipt integrity do not prove truth, correctness of a model answer, or persistent model identity.",
+      "start": 0,
+      "end": 982,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-3fb15304900344bedee5e2d0e8c7fe4ee21bd57bec71762a15bba13d57c93ed6",
+      "resultRoot": "sha256-8fcd1bae950ce76977173bf7a6eecd1e0e3faed4bd631b990afa032abb62b6d0",
+      "receiptId": "qr_af88af9ee8e74720bf372c7e",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-6195866d97be3faf624d6f7b2c6b535ceeeccbff70ec493e467bfff7f7437808",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-handoff/SKILL.md\nlocator: lines 1-5\n\n---\nname: pf-handoff\ndescription: Peer Field handoff procedure PFHANDOFF for scoped, traceable transfer and review.\n---",
+      "start": 0,
+      "end": 174,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-3fb15304900344bedee5e2d0e8c7fe4ee21bd57bec71762a15bba13d57c93ed6",
+      "resultRoot": "sha256-8fcd1bae950ce76977173bf7a6eecd1e0e3faed4bd631b990afa032abb62b6d0",
+      "receiptId": "qr_af88af9ee8e74720bf372c7e",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_af88af9ee8e74720bf372c7e",
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-3fb15304900344bedee5e2d0e8c7fe4ee21bd57bec71762a15bba13d57c93ed6",
+      "resultRoot": "sha256-8fcd1bae950ce76977173bf7a6eecd1e0e3faed4bd631b990afa032abb62b6d0",
+      "match": "all"
+    }
+  ]
+}

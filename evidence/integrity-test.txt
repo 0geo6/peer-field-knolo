@@ -1,0 +1,2 @@
+verify: altered image rejected
+cite: altered image rejected

@@ -1,0 +1,12 @@
+demo.py passed
+replay_model_run.py passed
+replay_experiment3.py passed
+verify_experiment3.py passed
+{
+  "scriptedTransportChecks": 21,
+  "modelTransportChecks": 12,
+  "inheritanceTransportChecks": 49,
+  "inheritanceSemanticChecks": 16,
+  "freshAIInference": false,
+  "archivalRunPreserved": true
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-64f478d282a73f56da66b4c6de47028a6bb81d74f3d2b0eb26157077d332c1d9",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-b-phase/SKILL.md\nlocator: lines 6-9\n\n# PFNODEBPHASE\n\nEVENT_JSON={\"id\":\"b-phase\",\"author\":\"B\",\"kind\":\"constraint\",\"metric\":\"reveal_phase_range_s\",\"value\":[0,17],\"scope\":\"shared\"}",
+      "start": 0,
+      "end": 195,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-2989a5f0a01f1a55665f1493c78ec5bc3bdf5f57a04596284833ebfcf88ae9d3",
+      "resultRoot": "sha256-72e4853519f1cf2eb34125e2ee501d0d8b666c0856140e1930c81f9d046273cd",
+      "receiptId": "qr_f45e3862cd6a4def9ee80670",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-a3996075cc463e4a0e044071b659eb03cec22735efbb8aabd7971ef7ec91de84",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-b-phase/SKILL.md\nlocator: lines 1-5\n\n---\nname: pf-b-phase\ndescription: Peer Field synthetic event PFNODEBPHASE; retrieve this exact handoff evidence, not a physical measurement.\n---",
+      "start": 0,
+      "end": 199,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-2989a5f0a01f1a55665f1493c78ec5bc3bdf5f57a04596284833ebfcf88ae9d3",
+      "resultRoot": "sha256-72e4853519f1cf2eb34125e2ee501d0d8b666c0856140e1930c81f9d046273cd",
+      "receiptId": "qr_f45e3862cd6a4def9ee80670",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_f45e3862cd6a4def9ee80670",
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-2989a5f0a01f1a55665f1493c78ec5bc3bdf5f57a04596284833ebfcf88ae9d3",
+      "resultRoot": "sha256-72e4853519f1cf2eb34125e2ee501d0d8b666c0856140e1930c81f9d046273cd",
+      "match": "all"
+    }
+  ]
+}

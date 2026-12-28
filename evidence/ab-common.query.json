@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-b2cb4374469ca925b58ef1eb31f6e4462bb4b26cec1057ccc52bdee79845c723",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-ab-common/SKILL.md\nlocator: lines 1-5\n\n---\nname: pf-ab-common\ndescription: Peer Field synthetic event PFNODEABCOMMON; retrieve this exact handoff evidence, not a physical measurement.\n---",
+      "start": 0,
+      "end": 205,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-6c7fa2c2d95504fbbcd45cbffbd0511ca32f81da77e110f9f3c3321d31508839",
+      "resultRoot": "sha256-7ca744f747c3c56fb3a2f0712ef172d8bfd968f3aab59a48f956b5b68f4f3e73",
+      "receiptId": "qr_ee14203c84594114bd038dd3",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-b85ac80581be459cb7098d9f7da3267e8c7339eacfb86a955a318a42424e5fbe",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-ab-common/SKILL.md\nlocator: lines 6-9\n\n# PFNODEABCOMMON\n\nEVENT_JSON={\"id\":\"ab-common\",\"author\":\"A\",\"kind\":\"derived\",\"metric\":\"light_sound_common_period_s\",\"value\":24,\"scope\":\"shared\",\"parents\":[\"a-light\",\"b-sound\"]}",
+      "start": 0,
+      "end": 233,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-6c7fa2c2d95504fbbcd45cbffbd0511ca32f81da77e110f9f3c3321d31508839",
+      "resultRoot": "sha256-7ca744f747c3c56fb3a2f0712ef172d8bfd968f3aab59a48f956b5b68f4f3e73",
+      "receiptId": "qr_ee14203c84594114bd038dd3",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_ee14203c84594114bd038dd3",
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-6c7fa2c2d95504fbbcd45cbffbd0511ca32f81da77e110f9f3c3321d31508839",
+      "resultRoot": "sha256-7ca744f747c3c56fb3a2f0712ef172d8bfd968f3aab59a48f956b5b68f4f3e73",
+      "match": "all"
+    }
+  ]
+}

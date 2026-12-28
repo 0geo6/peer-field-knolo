@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-8064f1ddbc348a066d5278ffd3c15f7f0a8cfa79e65450547ded83612d55828c",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-a-light/SKILL.md\nlocator: lines 6-9\n\n# PFNODEALIGHT\n\nEVENT_JSON={\"id\":\"a-light\",\"author\":\"A\",\"kind\":\"observation\",\"metric\":\"light_period_s\",\"value\":8,\"scope\":\"shared\",\"samples\":[0,8,16,24]}",
+      "start": 0,
+      "end": 207,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-227b2185eb08713216bfcf395835e16b534cb7bad22d01eabc82ad23c0e8c22d",
+      "resultRoot": "sha256-ab79a373c9637d7f9725d89c151eda1d0770dd70e217e47809d896699dca439e",
+      "receiptId": "qr_8855a1a4a39c45ab8af84f84",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-d6b269ac16f726e66549acbea8e7f10b6db57f53a69e59daf4be1ca728fba7bb",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-a-light/SKILL.md\nlocator: lines 1-5\n\n---\nname: pf-a-light\ndescription: Peer Field synthetic event PFNODEALIGHT; retrieve this exact handoff evidence, not a physical measurement.\n---",
+      "start": 0,
+      "end": 199,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-227b2185eb08713216bfcf395835e16b534cb7bad22d01eabc82ad23c0e8c22d",
+      "resultRoot": "sha256-ab79a373c9637d7f9725d89c151eda1d0770dd70e217e47809d896699dca439e",
+      "receiptId": "qr_8855a1a4a39c45ab8af84f84",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_8855a1a4a39c45ab8af84f84",
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-227b2185eb08713216bfcf395835e16b534cb7bad22d01eabc82ad23c0e8c22d",
+      "resultRoot": "sha256-ab79a373c9637d7f9725d89c151eda1d0770dd70e217e47809d896699dca439e",
+      "match": "all"
+    }
+  ]
+}

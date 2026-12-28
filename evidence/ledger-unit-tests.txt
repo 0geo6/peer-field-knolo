@@ -1,0 +1,34 @@
+PASS initial installation nine current
+PASS contradiction blocks four descendants
+PASS correction supersedes both observations and stales four descendants
+PASS recomputation new 60 seconds and no eligible positive event
+PASS no mutation of initial ledger
+PASS recomputation refuses arbitrary or tampered input
+PASS second domain: stock 9 minus reserved 7 gives 2 and rejects four-unit allocation
+PASS same value in another observation is not conflict
+PASS object key ordering canonicalizes equality
+PASS different context not conflated
+PASS different metric not conflated
+PASS one correction does not resolve other incompatible active evidence
+PASS correction chain never revives historical input
+PASS both stale and blocked causes retained
+PASS multiple branches propagate without duplicate causes
+PASS duplicate ID rejected
+PASS missing parent rejected
+PASS missing correction target rejected
+PASS cyclic parent references rejected
+PASS cycle in correction references rejected
+PASS noncyclic forward reference rejected
+PASS wrong metric correction rejected
+PASS wrong context correction rejected
+PASS derived event without parents rejected
+PASS observation cannot masquerade as derived
+PASS duplicate parent rejected
+PASS unsupported verification claim rejected
+PASS private reference cannot enter shared graph
+PASS local-only ledger cannot enter pack pipeline
+PASS no backend inference: arbitrary derived claim is current, not truth
+PASS invalid identifier rejected
+PASS JSON input bounded
+PASS unsafe integer rejected rather than silently conflated
+33 deterministic ledger tests passed

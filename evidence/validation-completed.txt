@@ -1,0 +1,11 @@
+{
+  "transport_checks": 49,
+  "validation_checks": 16,
+  "variant_plan": [
+    [
+      24,
+      10
+    ]
+  ],
+  "variant_unshifted": 168
+}

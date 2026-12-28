@@ -1,0 +1,2 @@
+69 independently computed ledger cases matched JavaScript CLI states and all root-cause IDs.
+Independent enumeration: installation first positive recurrence 60 s; no eligible event before 60 s. Inventory 2 available; four-unit allocation fails.

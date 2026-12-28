@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-4c7f6fe7f89df7af19fe08442fb2afd912607ac03a19943d6a53852c71010ff7",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-c-next/SKILL.md\nlocator: lines 1-5\n\n---\nname: pf-c-next\ndescription: Peer Field synthetic event PFNODECNEXT; retrieve this exact handoff evidence, not a physical measurement.\n---",
+      "start": 0,
+      "end": 196,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-7ed99139af43232a80f68536f243310ce00ab017849eff4f58bb4d3db99e0488",
+      "resultRoot": "sha256-16c093e2d035aa7693f093882cd4f87788d9c15bc8721588eafce49f23bde2ad",
+      "receiptId": "qr_ae5706704dda4f2aafde0401",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-d0e65f9dc55065b685e116b5615a22cd8d83f97b8f0f0d16eac4fd730439e13b",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-c-next/SKILL.md\nlocator: lines 6-9\n\n# PFNODECNEXT\n\nEVENT_JSON={\"id\":\"c-next\",\"author\":\"C\",\"kind\":\"derived\",\"metric\":\"next_shifted_triple_s\",\"value\":96,\"scope\":\"shared\",\"parents\":[\"ab-plan\",\"ab-common\",\"c-reveal\"]}",
+      "start": 0,
+      "end": 231,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-7ed99139af43232a80f68536f243310ce00ab017849eff4f58bb4d3db99e0488",
+      "resultRoot": "sha256-16c093e2d035aa7693f093882cd4f87788d9c15bc8721588eafce49f23bde2ad",
+      "receiptId": "qr_ae5706704dda4f2aafde0401",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_ae5706704dda4f2aafde0401",
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-7ed99139af43232a80f68536f243310ce00ab017849eff4f58bb4d3db99e0488",
+      "resultRoot": "sha256-16c093e2d035aa7693f093882cd4f87788d9c15bc8721588eafce49f23bde2ad",
+      "match": "all"
+    }
+  ]
+}

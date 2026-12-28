@@ -1,0 +1,23 @@
+{
+  "sha256": "cfa90ed3827d783366949c1f4f6d501c77172dcc5a11780818731a26efd07df8",
+  "stateRoot": "sha256-a5f84e0c4a5e3a01498f61fd3757fa2af3fd0eb2e86d6ea87ddc544d82f2ada4",
+  "eventCount": 2,
+  "liveRanges": 4,
+  "proof": [
+    {
+      "eventId": "source",
+      "token": "PFLEDGERNODE001",
+      "receiptId": "qr_019600537b854e07b6959198",
+      "bundleSha256": "sha256-5478b2736d51e4af0217ede842310ed415be88ffd09601f7fccd1f9d248e31f7",
+      "ranges": 2
+    },
+    {
+      "eventId": "result",
+      "token": "PFLEDGERNODE002",
+      "receiptId": "qr_c23e9b978a1b44979120fcb4",
+      "bundleSha256": "sha256-501c714503a991635ae90644f031f7c0d5692baf60bb1dfdfd12744dedd745ec",
+      "ranges": 2
+    }
+  ],
+  "scope": "Retrieval integrity only; ledger status is a separate deterministic evaluation"
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-9bf1011969a9767e1736fb7a92c3f1a2675aa9d62d8e249af74a446ec18c9ab6",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-c-reveal/SKILL.md\nlocator: lines 6-9\n\n# PFNODECREVEAL\n\nEVENT_JSON={\"id\":\"c-reveal\",\"author\":\"C\",\"kind\":\"observation\",\"metric\":\"reveal_period_s\",\"value\":18,\"scope\":\"shared\",\"samples\":[0,18,36,54]}",
+      "start": 0,
+      "end": 213,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-a3521fc2ea3474002b918f0387c24c343a9386f7977639a793aa9ed5434c74dc",
+      "resultRoot": "sha256-f2845e63400d6b480fe16b4fcd66cd20f855f4ea6c12932d20481e4c64e84a3b",
+      "receiptId": "qr_b156e4a9eaab4ff1a7502707",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-cdd83814ee0c2493a1e447403469033404dfe81daf7ebc82b4199417a1601b3c",
+      "kind": "chunk",
+      "excerpt": "source: skills/pf-c-reveal/SKILL.md\nlocator: lines 1-5\n\n---\nname: pf-c-reveal\ndescription: Peer Field synthetic event PFNODECREVEAL; retrieve this exact handoff evidence, not a physical measurement.\n---",
+      "start": 0,
+      "end": 202,
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-a3521fc2ea3474002b918f0387c24c343a9386f7977639a793aa9ed5434c74dc",
+      "resultRoot": "sha256-f2845e63400d6b480fe16b4fcd66cd20f855f4ea6c12932d20481e4c64e84a3b",
+      "receiptId": "qr_b156e4a9eaab4ff1a7502707",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_b156e4a9eaab4ff1a7502707",
+      "stateRoot": "sha256-21e47710ac4108483d30add5869bef3e14479dc5d2fbe1e43a55021c6c6953b2",
+      "planRoot": "sha256-a3521fc2ea3474002b918f0387c24c343a9386f7977639a793aa9ed5434c74dc",
+      "resultRoot": "sha256-f2845e63400d6b480fe16b4fcd66cd20f855f4ea6c12932d20481e4c64e84a3b",
+      "match": "all"
+    }
+  ]
+}
