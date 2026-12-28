@@ -1,0 +1,4 @@
+{
+  "A":{"reply":"In trial T-903, projection onset was reported at 4.2 seconds after the reference cue. I still need the sound onset measurement from the same trial to determine whether they coincided.","event":{"id":"a-projection","author":"A","trial":"T-903","metric":"projection_onset_s","value":4.2,"scope":"shared","interpretation":"Unverified projection onset measurement; alignment remains undetermined."}},
+  "B":{"reply":"In trial T-903, the sound onset was reported at 2.7 seconds after the reference cue. I still need the projection’s observed timing from the same trial to determine whether they coincided.","event":{"id":"b-audio","author":"B","trial":"T-903","metric":"sound_onset_s","value":2.7,"scope":"shared","interpretation":"Unverified synthetic observation: sound onset occurred 2.7 seconds after the reference cue."}}
+}

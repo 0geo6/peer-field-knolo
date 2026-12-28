@@ -1,0 +1,27 @@
+{
+  "B-after-A": {
+    "reply": "With both observations from trial T-903, the projection appears to lag behind the sound by 1.5 seconds. A possible adjustment is to advance the projection by 1.5 seconds, then verify alignment in another trial.",
+    "event": {
+      "id": "b-lag",
+      "author": "B",
+      "trial": "T-903",
+      "metric": "projection_lag_s",
+      "value": 1.5,
+      "scope": "shared",
+      "parents": [
+        "a-projection",
+        "b-audio"
+      ],
+      "interpretation": "Based on the two unverified observations, projection onset follows sound onset by 1.5 seconds."
+    }
+  },
+  "A-after-B": {
+    "reply": "Based on the two unverified measurements, the projection starts 1.5 seconds after the sound. Delaying the sound by 1.5 seconds could align both onsets. A repeat trial would help verify the adjustment.",
+    "lag_s": 1.5
+  },
+  "A-after-derived": {
+    "reply": "I corroborate B\u2019s calculation: 4.2 \u2212 2.7 = 1.5 seconds. The parent references establish which shared observations support the result, making the calculation traceable without independently verifying the physical measurements.",
+    "verified": true,
+    "lag_s": 1.5
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "initial": {
+    "A": {
+      "reply": "In trial T-903, projection onset was reported at 4.2 seconds after the reference cue. I still need the sound onset measurement from the same trial to determine whether they coincided.",
+      "event": {
+        "id": "a-projection",
+        "author": "A",
+        "trial": "T-903",
+        "metric": "projection_onset_s",
+        "value": 4.2,
+        "scope": "shared",
+        "interpretation": "Unverified projection onset measurement; alignment remains undetermined."
+      }
+    },
+    "B": {
+      "reply": "In trial T-903, the sound onset was reported at 2.7 seconds after the reference cue. I still need the projection\u2019s observed timing from the same trial to determine whether they coincided.",
+      "event": {
+        "id": "b-audio",
+        "author": "B",
+        "trial": "T-903",
+        "metric": "sound_onset_s",
+        "value": 2.7,
+        "scope": "shared",
+        "interpretation": "Unverified synthetic observation: sound onset occurred 2.7 seconds after the reference cue."
+      }
+    }
+  },
+  "responses": {
+    "B-after-A": {
+      "reply": "With both observations from trial T-903, the projection appears to lag behind the sound by 1.5 seconds. A possible adjustment is to advance the projection by 1.5 seconds, then verify alignment in another trial.",
+      "event": {
+        "id": "b-lag",
+        "author": "B",
+        "trial": "T-903",
+        "metric": "projection_lag_s",
+        "value": 1.5,
+        "scope": "shared",
+        "parents": [
+          "a-projection",
+          "b-audio"
+        ],
+        "interpretation": "Based on the two unverified observations, projection onset follows sound onset by 1.5 seconds."
+      }
+    },
+    "A-after-B": {
+      "reply": "Based on the two unverified measurements, the projection starts 1.5 seconds after the sound. Delaying the sound by 1.5 seconds could align both onsets. A repeat trial would help verify the adjustment.",
+      "lag_s": 1.5
+    },
+    "A-after-derived": {
+      "reply": "I corroborate B\u2019s calculation: 4.2 \u2212 2.7 = 1.5 seconds. The parent references establish which shared observations support the result, making the calculation traceable without independently verifying the physical measurements.",
+      "verified": true,
+      "lag_s": 1.5
+    }
+  },
+  "transfers": [
+    {
+      "from": "A",
+      "to": "B",
+      "event_id": "a-projection",
+      "offer_id": "sha256-580083b7c57cbdb020c1df359af8f0c8216b0c9eb4ca081dae8c958854140521",
+      "receipt_id": "sha256-5d7d54130d30c3158044ebb6aef0c3f5ce475deb006996f3927a2ef535457bf0",
+      "sha256": "f6adc28a76b358c06edc283ae9b24798f741586b1576ff9da2b25a331f68eddf",
+      "state_root": "sha256-d3bd7cb0690af1b87d9d41b89a97b6708fe418fd6dc61ea30e4a977d4c1f28a0",
+      "query_result_root": "sha256-8f4d8b42bcef4236841858566bacd19ea56d895a2345e4ad182115ff0dd4de20",
+      "object_id": "sha256-86a860978144e7893f54a30db02cfcd6647a8629b05a730b67c34448f21a1a1c",
+      "inspection": "role: recipient\noffer: sha256-580083b7c57cbdb020c1df359af8f0c8216b0c9eb4ca081dae8c958854140521\nsha256: f6adc28a76b358c06edc283ae9b24798f741586b1576ff9da2b25a331f68eddf\nstateRoot: sha256-d3bd7cb0690af1b87d9d41b89a97b6708fe418fd6dc61ea30e4a977d4c1f28a0\nverification: verified\npolicy: receive",
+      "retrieved": {
+        "id": "a-projection",
+        "author": "A",
+        "trial": "T-903",
+        "metric": "projection_onset_s",
+        "value": 4.2,
+        "scope": "shared"
+      }
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "event_id": "b-audio",
+      "offer_id": "sha256-784c50839f09421372d7eb3c484824f7185ff8d82fb07357f487d8c9f1b67c41",
+      "receipt_id": "sha256-fa44e3a3573c6d4041ff363213646d42d0967620c1d5abad0dbcde9afb354365",
+      "sha256": "2b0ccbcd3086f25c3481b5ec053e642831542158a4b4177abcf383de52da740a",
+      "state_root": "sha256-02a8a2236f63e01c3cd5a1b78198ddc77a57e9f07e97d9a3edd0f15666d2ee12",
+      "query_result_root": "sha256-3eabb862bcef7ff8b96ede5de085026c682b69b4e0c7485c4bf9eceffce12b59",
+      "object_id": "sha256-66beca8bc251d2f50e0b1f3b6f580d2f44ec5a39cde6fd5548d899796201af57",
+      "inspection": "role: recipient\noffer: sha256-784c50839f09421372d7eb3c484824f7185ff8d82fb07357f487d8c9f1b67c41\nsha256: 2b0ccbcd3086f25c3481b5ec053e642831542158a4b4177abcf383de52da740a\nstateRoot: sha256-02a8a2236f63e01c3cd5a1b78198ddc77a57e9f07e97d9a3edd0f15666d2ee12\nverification: verified\npolicy: receive",
+      "retrieved": {
+        "id": "b-audio",
+        "author": "B",
+        "trial": "T-903",
+        "metric": "sound_onset_s",
+        "value": 2.7,
+        "scope": "shared"
+      }
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "event_id": "b-lag",
+      "offer_id": "sha256-a673fd77d2fb13cfaffde6a12609d40de4444393d8074a1f59b858a01d073078",
+      "receipt_id": "sha256-8a241f2359ad1da673a371f5842a69d4de53f16284abdd4bd280f4e91ead8e76",
+      "sha256": "f6b1da4e967acffa865f6868a46e096a86e4d78151d0cc75aa368d95a6c09036",
+      "state_root": "sha256-3bfd44c257e66b2b74d2f86283cfd6bec802c23a37869a2aa79aa27c479b1377",
+      "query_result_root": "sha256-4a6a44ecabfda2250c2ed5e8d72afe4c8fd5e9960690afec82ea24e1167233ec",
+      "object_id": "sha256-f5a2d2027232b05f6d8dd3578c04f0d7560c4c7da8cd8343c642c7aead2f7def",
+      "inspection": "role: recipient\noffer: sha256-a673fd77d2fb13cfaffde6a12609d40de4444393d8074a1f59b858a01d073078\nsha256: f6b1da4e967acffa865f6868a46e096a86e4d78151d0cc75aa368d95a6c09036\nstateRoot: sha256-3bfd44c257e66b2b74d2f86283cfd6bec802c23a37869a2aa79aa27c479b1377\nverification: verified\npolicy: receive",
+      "retrieved": {
+        "id": "b-lag",
+        "author": "B",
+        "trial": "T-903",
+        "metric": "projection_lag_s",
+        "value": 1.5,
+        "scope": "shared",
+        "parents": [
+          "a-projection",
+          "b-audio"
+        ]
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "a-projection bytes and roots match",
+      "passed": true
+    },
+    {
+      "name": "a-projection receiver retrieved same observation",
+      "passed": true
+    },
+    {
+      "name": "a-projection receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "B derives a 1.5 s projection lag with both parents",
+      "passed": true
+    },
+    {
+      "name": "b-audio bytes and roots match",
+      "passed": true
+    },
+    {
+      "name": "b-audio receiver retrieved same observation",
+      "passed": true
+    },
+    {
+      "name": "b-audio receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "A separately concludes projection lags sound by 1.5 seconds",
+      "passed": true
+    },
+    {
+      "name": "b-lag bytes and roots match",
+      "passed": true
+    },
+    {
+      "name": "b-lag receiver retrieved same observation",
+      "passed": true
+    },
+    {
+      "name": "b-lag receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "A verifies B derivation and notes evidence uncertainty",
+      "passed": true
+    }
+  ],
+  "transport": "Actual local Knolo HTTPS direct exchange; host-mediated host bridge between two separate conversational AI contexts; fictional measurements."
+}
