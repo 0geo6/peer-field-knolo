@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Peer Field · Experience knowledge in motion</title><meta name="description" content="Watch knowledge move, inherit a conclusion and see what changes when a fact is corrected."><link rel="stylesheet" href="experience.css"></head>
+<body>
+<main class="shell">
+  <header class="top"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Peer Field</span></div><button id="reset" class="quiet" aria-label="Reset field">Reset</button></header>
+  <nav class="tabs" aria-label="Depth"><button id="experience-tab" aria-current="page">Experience</button><button id="understand-tab">Understand</button><button id="verify-tab">Verify</button></nav>
+  <section class="intro"><p id="mode" class="mode">Recorded exchange · illustrated</p><h1 id="headline">Knowledge moves.</h1><p id="subtitle">Two observations form an insight. A third peer inherits it.</p></section>
+  <div class="work">
+   <section id="field" class="field" aria-label="Knowledge network">
+    <div class="phase-row"><span id="phase-label">Share &amp; inherit</span><span id="phase-count">1 / 4</span></div>
+    <svg id="net" viewBox="0 0 440 360" role="group" aria-label="Peer knowledge graph">
+      <defs><radialGradient id="fieldglow"><stop stop-color="#2b5244" stop-opacity=".24"/><stop offset="1" stop-color="#101817" stop-opacity="0"/></radialGradient></defs>
+      <ellipse cx="220" cy="181" rx="207" ry="169" fill="url(#fieldglow)" aria-hidden="true"/>
+      <g id="edges" aria-hidden="true"><path id="edge-a" d="M105 85 C110 131 170 147 220 171"/><path id="edge-b" d="M335 85 C330 131 270 147 220 171"/><path id="edge-c" d="M220 193 C220 231 220 257 220 294"/></g>
+      <g id="node-a" class="node" tabindex="0" role="button" data-key="a"><circle class="halo" cx="105" cy="85" r="36"/><circle class="disc" cx="105" cy="85" r="29"/><text x="105" y="85" class="n-letter">A</text><text id="a-value" x="105" y="41" class="n-value">8 s</text><text x="105" y="132" class="n-label">Light</text></g>
+      <g id="node-b" class="node" tabindex="0" role="button" data-key="b"><circle class="halo" cx="335" cy="85" r="36"/><circle class="disc" cx="335" cy="85" r="29"/><text x="335" y="85" class="n-letter">B</text><text id="b-value" x="335" y="41" class="n-value">12 s</text><text x="335" y="132" class="n-label">Sound</text></g>
+      <g id="node-h" class="node" tabindex="0" role="button" data-key="h"><circle class="halo" cx="220" cy="181" r="51"/><circle class="disc" cx="220" cy="181" r="44"/><text id="hub-value" x="220" y="179" class="hub-value">24 s</text><text id="hub-label" x="220" y="201" class="hub-label">insight</text></g>
+      <g id="node-c" class="node" tabindex="0" role="button" data-key="c"><circle class="halo" cx="220" cy="294" r="36"/><circle class="disc" cx="220" cy="294" r="29"/><text x="220" y="294" class="n-letter">C</text><text id="c-label" x="220" y="340" class="n-label">Inherits 24 s</text></g>
+      <g id="old-node" class="node old-node" tabindex="0" role="button" data-key="old" style="display:none"><rect x="321" y="190" width="102" height="42" rx="12" class="old-disc"/><text x="372" y="204" class="old-text">24 s</text><text x="372" y="220" class="old-caption">stale</text></g>
+      <g id="particles" aria-hidden="true"></g>
+    </svg>
+    <div class="field-footer"><span id="graph-status" class="graph-status">Recorded transfer</span><button id="motion" class="quiet">Replay motion</button></div>
+   </section>
+   <section class="detail" id="detail" aria-labelledby="detail-title" hidden><div class="detail-heading"><h2 id="detail-title"></h2><button id="return-field" class="quiet">Back to field</button></div><div id="detail-content"></div></section>
+  </div>
+  <section class="story" aria-live="polite"><div class="story-copy"><h2 id="story-title">A shared rhythm emerges.</h2><p id="story-text">C receives the 24-second result, not A and B's original observations.</p></div><button id="next" class="primary">Introduce contradiction</button></section>
+  <footer><span id="disclaimer">Animation illustrates recorded events; timing is compressed.</span><button id="all-tools" class="quiet">Evidence &amp; tools</button></footer>
+  <noscript>This experience requires JavaScript. <a href="index.html">Open the original lab</a> or <a href="recorded.html">recorded exchange</a>.</noscript>
+</main>
+<script src="data.js"></script><script src="ledger.js"></script><script src="fixtures.js"></script><script src="experience.js"></script></body></html>
