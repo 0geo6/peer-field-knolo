@@ -1,0 +1,14 @@
+{
+  "keys": [
+    {
+      "principal": "A",
+      "keyId": "A-demo",
+      "publicKey": "rJPfzqiiT7VpV1jysnT81NC9PquIjAPM/cSgEubOLj0="
+    },
+    {
+      "principal": "B",
+      "keyId": "B-demo",
+      "publicKey": "a4Egt6G0evysSzSaD5K48S/IELuLJWA8YiI913DfOwA="
+    }
+  ]
+}

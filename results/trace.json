@@ -1,0 +1,851 @@
+{
+  "title": "Peer Field",
+  "transport": "Actual Knolo HTTPS peer exchange on loopback; scripted peers, synthetic data",
+  "stages": [
+    {
+      "stage": "Independent discovery",
+      "A": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-local",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "personal_note",
+            "value": "fictional private note",
+            "scope": "private",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        }
+      ],
+      "B": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "b-time",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "duration_h",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "local": true
+          }
+        }
+      ],
+      "insight_A": {
+        "status": "incomplete"
+      },
+      "insight_B": {
+        "status": "incomplete"
+      }
+    },
+    {
+      "stage": "A \u2192 B",
+      "A": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-local",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "personal_note",
+            "value": "fictional private note",
+            "scope": "private",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        }
+      ],
+      "B": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "b-time",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "duration_h",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "receipt_id": "sha256-94410b1dc413ed5153d08e6a8aff45ee2dcfe04534f95b7a648f219b520fd60a",
+            "image_sha256": "12a894aceebe86f95e2d08563d27f90394f4d5e7176d0de6ef771c75a480c35a"
+          }
+        }
+      ],
+      "insight_A": {
+        "status": "incomplete"
+      },
+      "insight_B": {
+        "status": "derived",
+        "energy_wh": 6
+      }
+    },
+    {
+      "stage": "B \u2192 A",
+      "A": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-local",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "personal_note",
+            "value": "fictional private note",
+            "scope": "private",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "b-time",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "duration_h",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "receipt_id": "sha256-b7ea94f4d086e1c28592c58f95585c7b1076c8a1e20069d4e4f02dafc306b5fc",
+            "image_sha256": "ce68cacdac38e36c814f1d99168d3b9a3c8b0c764f065236aef364a129e7ddc9"
+          }
+        }
+      ],
+      "B": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "b-time",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "duration_h",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "receipt_id": "sha256-94410b1dc413ed5153d08e6a8aff45ee2dcfe04534f95b7a648f219b520fd60a",
+            "image_sha256": "12a894aceebe86f95e2d08563d27f90394f4d5e7176d0de6ef771c75a480c35a"
+          }
+        }
+      ],
+      "insight_A": {
+        "status": "derived",
+        "energy_wh": 6
+      },
+      "insight_B": {
+        "status": "derived",
+        "energy_wh": 6
+      }
+    },
+    {
+      "stage": "Derived knowledge returns to A",
+      "A": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-local",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "personal_note",
+            "value": "fictional private note",
+            "scope": "private",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "b-time",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "duration_h",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "receipt_id": "sha256-b7ea94f4d086e1c28592c58f95585c7b1076c8a1e20069d4e4f02dafc306b5fc",
+            "image_sha256": "ce68cacdac38e36c814f1d99168d3b9a3c8b0c764f065236aef364a129e7ddc9"
+          }
+        },
+        {
+          "event": {
+            "id": "b-energy",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "energy_wh",
+            "value": 6,
+            "scope": "shared",
+            "parents": [
+              "a-power",
+              "b-time"
+            ]
+          },
+          "source": {
+            "peer": "B",
+            "receipt_id": "sha256-851502b6ef3ab23f5e006aed2e47da70721cefe6331b217690fbb2342c3fb444",
+            "image_sha256": "0c2444a75f2a018cc0820483c1c74bc4e011ec59f0a0be77a8f726b8c3762590"
+          }
+        }
+      ],
+      "B": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "b-time",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "duration_h",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "receipt_id": "sha256-94410b1dc413ed5153d08e6a8aff45ee2dcfe04534f95b7a648f219b520fd60a",
+            "image_sha256": "12a894aceebe86f95e2d08563d27f90394f4d5e7176d0de6ef771c75a480c35a"
+          }
+        },
+        {
+          "event": {
+            "id": "b-energy",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "energy_wh",
+            "value": 6,
+            "scope": "shared",
+            "parents": [
+              "a-power",
+              "b-time"
+            ]
+          },
+          "source": {
+            "peer": "B",
+            "local": true
+          }
+        }
+      ],
+      "insight_A": {
+        "status": "derived",
+        "energy_wh": 6
+      },
+      "insight_B": {
+        "status": "derived",
+        "energy_wh": 6
+      }
+    },
+    {
+      "stage": "New measurement creates disagreement",
+      "A": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-local",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "personal_note",
+            "value": "fictional private note",
+            "scope": "private",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "b-time",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "duration_h",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "receipt_id": "sha256-b7ea94f4d086e1c28592c58f95585c7b1076c8a1e20069d4e4f02dafc306b5fc",
+            "image_sha256": "ce68cacdac38e36c814f1d99168d3b9a3c8b0c764f065236aef364a129e7ddc9"
+          }
+        },
+        {
+          "event": {
+            "id": "b-energy",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "energy_wh",
+            "value": 6,
+            "scope": "shared",
+            "parents": [
+              "a-power",
+              "b-time"
+            ]
+          },
+          "source": {
+            "peer": "B",
+            "receipt_id": "sha256-851502b6ef3ab23f5e006aed2e47da70721cefe6331b217690fbb2342c3fb444",
+            "image_sha256": "0c2444a75f2a018cc0820483c1c74bc4e011ec59f0a0be77a8f726b8c3762590"
+          }
+        },
+        {
+          "event": {
+            "id": "b-power-alt",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "receipt_id": "sha256-95b60a409d828a05dd75489aee71306494d6c866c9cab4944c29057ac9f7d525",
+            "image_sha256": "59a8df33e60d55219f819d78917341745683da30421ccbef72c2aebe80ddf6a2"
+          }
+        }
+      ],
+      "B": [
+        {
+          "event": {
+            "id": "origin",
+            "author": "collective",
+            "subject": "lamp-1",
+            "metric": "trial",
+            "value": "lamp study",
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "origin"
+          }
+        },
+        {
+          "event": {
+            "id": "b-time",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "duration_h",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "a-power",
+            "author": "A",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 2,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "A",
+            "receipt_id": "sha256-94410b1dc413ed5153d08e6a8aff45ee2dcfe04534f95b7a648f219b520fd60a",
+            "image_sha256": "12a894aceebe86f95e2d08563d27f90394f4d5e7176d0de6ef771c75a480c35a"
+          }
+        },
+        {
+          "event": {
+            "id": "b-energy",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "energy_wh",
+            "value": 6,
+            "scope": "shared",
+            "parents": [
+              "a-power",
+              "b-time"
+            ]
+          },
+          "source": {
+            "peer": "B",
+            "local": true
+          }
+        },
+        {
+          "event": {
+            "id": "b-power-alt",
+            "author": "B",
+            "subject": "lamp-1",
+            "metric": "power_w",
+            "value": 3,
+            "scope": "shared",
+            "parents": []
+          },
+          "source": {
+            "peer": "B",
+            "local": true
+          }
+        }
+      ],
+      "insight_A": {
+        "status": "conflict",
+        "metric_values": {
+          "power_w": [
+            2,
+            3
+          ],
+          "duration_h": [
+            3
+          ]
+        }
+      },
+      "insight_B": {
+        "status": "conflict",
+        "metric_values": {
+          "duration_h": [
+            3
+          ],
+          "power_w": [
+            2,
+            3
+          ]
+        }
+      }
+    }
+  ],
+  "transfers": [
+    {
+      "from": "A",
+      "to": "B",
+      "event_id": "a-power",
+      "offer_id": "sha256-830172f35e08f9fd29a924c9bfe833fe7b58b54dd6793c327f9797d26b613b90",
+      "receipt_id": "sha256-94410b1dc413ed5153d08e6a8aff45ee2dcfe04534f95b7a648f219b520fd60a",
+      "sha256": "12a894aceebe86f95e2d08563d27f90394f4d5e7176d0de6ef771c75a480c35a",
+      "state_root": "sha256-71787eacd971cb76f594ae55d908ac7a555c6b9311071fb1212a9c12faa7d249",
+      "query_result_root": "sha256-4b525d883cecc30e32d70b561d6a9a4fbe43431df69885cef00cf9fbba71d9f0",
+      "object_id": "sha256-305d3a992a23dc515be4a3e38169fac9a251ff19695e7e948e80371df9cdb5a3",
+      "inspection": "role: recipient\noffer: sha256-830172f35e08f9fd29a924c9bfe833fe7b58b54dd6793c327f9797d26b613b90\nsha256: 12a894aceebe86f95e2d08563d27f90394f4d5e7176d0de6ef771c75a480c35a\nstateRoot: sha256-71787eacd971cb76f594ae55d908ac7a555c6b9311071fb1212a9c12faa7d249\nverification: verified\npolicy: receive",
+      "retrieved": {
+        "id": "a-power",
+        "author": "A",
+        "subject": "lamp-1",
+        "metric": "power_w",
+        "value": 2,
+        "scope": "shared",
+        "parents": []
+      }
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "event_id": "b-time",
+      "offer_id": "sha256-5cc9cbae9acf79530fd69783a0432ee3709d82a3d0651a9bab4caac01c3ebad3",
+      "receipt_id": "sha256-b7ea94f4d086e1c28592c58f95585c7b1076c8a1e20069d4e4f02dafc306b5fc",
+      "sha256": "ce68cacdac38e36c814f1d99168d3b9a3c8b0c764f065236aef364a129e7ddc9",
+      "state_root": "sha256-6aed5ce58b6ac965d52c23b8aca39b2f50dc2eb44772d8083af96e3c0dd2421e",
+      "query_result_root": "sha256-94de55881d6c0a276f022e9f8f17cb15c901be68789d294540c14f03f7be0bb9",
+      "object_id": "sha256-e17ef02ab483186677935dbe6f73760a5d3edbe2f91db2d2d8b1b9d4ade5aafe",
+      "inspection": "role: recipient\noffer: sha256-5cc9cbae9acf79530fd69783a0432ee3709d82a3d0651a9bab4caac01c3ebad3\nsha256: ce68cacdac38e36c814f1d99168d3b9a3c8b0c764f065236aef364a129e7ddc9\nstateRoot: sha256-6aed5ce58b6ac965d52c23b8aca39b2f50dc2eb44772d8083af96e3c0dd2421e\nverification: verified\npolicy: receive",
+      "retrieved": {
+        "id": "b-time",
+        "author": "B",
+        "subject": "lamp-1",
+        "metric": "duration_h",
+        "value": 3,
+        "scope": "shared",
+        "parents": []
+      }
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "event_id": "b-energy",
+      "offer_id": "sha256-da539314834efd80de08f53a4e3b41afe4581cf455716a8be31821ef0fdc9d69",
+      "receipt_id": "sha256-851502b6ef3ab23f5e006aed2e47da70721cefe6331b217690fbb2342c3fb444",
+      "sha256": "0c2444a75f2a018cc0820483c1c74bc4e011ec59f0a0be77a8f726b8c3762590",
+      "state_root": "sha256-efe42cf74fa265f4597e31e6dbcb5c5903223039ede9da6d11acf421af651975",
+      "query_result_root": "sha256-d63280d1e20ddfa446504040dd9868ffab9fc7f07ace09b5076b19d11617d8d6",
+      "object_id": "sha256-cbde9dfb2653ff79837f660e6f6d1036a5cbb60a00567611f2c89f2e4fbd3f7f",
+      "inspection": "role: recipient\noffer: sha256-da539314834efd80de08f53a4e3b41afe4581cf455716a8be31821ef0fdc9d69\nsha256: 0c2444a75f2a018cc0820483c1c74bc4e011ec59f0a0be77a8f726b8c3762590\nstateRoot: sha256-efe42cf74fa265f4597e31e6dbcb5c5903223039ede9da6d11acf421af651975\nverification: verified\npolicy: receive",
+      "retrieved": {
+        "id": "b-energy",
+        "author": "B",
+        "subject": "lamp-1",
+        "metric": "energy_wh",
+        "value": 6,
+        "scope": "shared",
+        "parents": [
+          "a-power",
+          "b-time"
+        ]
+      }
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "event_id": "b-power-alt",
+      "offer_id": "sha256-9a4393d397bae015a8979966773694ee3d700d20880faac4f89f479aefb5833a",
+      "receipt_id": "sha256-95b60a409d828a05dd75489aee71306494d6c866c9cab4944c29057ac9f7d525",
+      "sha256": "59a8df33e60d55219f819d78917341745683da30421ccbef72c2aebe80ddf6a2",
+      "state_root": "sha256-277ecc67e5cda0657c24aec11aba444beee6a70a4a734bc81561953d17916808",
+      "query_result_root": "sha256-1133196fd7dd9cb111448a6062b0bfdaeb8ed5d6b9e08d5f76daa358a06dfb3e",
+      "object_id": "sha256-6751cfce6ebb5af742fdbb77abde5bcbfee26780c2d83258ddc965c1288290d8",
+      "inspection": "role: recipient\noffer: sha256-9a4393d397bae015a8979966773694ee3d700d20880faac4f89f479aefb5833a\nsha256: 59a8df33e60d55219f819d78917341745683da30421ccbef72c2aebe80ddf6a2\nstateRoot: sha256-277ecc67e5cda0657c24aec11aba444beee6a70a4a734bc81561953d17916808\nverification: verified\npolicy: receive",
+      "retrieved": {
+        "id": "b-power-alt",
+        "author": "B",
+        "subject": "lamp-1",
+        "metric": "power_w",
+        "value": 3,
+        "scope": "shared",
+        "parents": []
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "Neither peer can derive energy before exchange",
+      "passed": true
+    },
+    {
+      "name": "a-power bytes and roots match",
+      "passed": true
+    },
+    {
+      "name": "a-power receiver retrieved same observation",
+      "passed": true
+    },
+    {
+      "name": "a-power receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "B can derive energy after A\u2192B",
+      "passed": true
+    },
+    {
+      "name": "b-time bytes and roots match",
+      "passed": true
+    },
+    {
+      "name": "b-time receiver retrieved same observation",
+      "passed": true
+    },
+    {
+      "name": "b-time receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "Both derive 6 Wh after reciprocal exchange",
+      "passed": true
+    },
+    {
+      "name": "A retains local private event; B never receives it",
+      "passed": true
+    },
+    {
+      "name": "Replaying received event is idempotent",
+      "passed": true
+    },
+    {
+      "name": "b-energy bytes and roots match",
+      "passed": true
+    },
+    {
+      "name": "b-energy receiver retrieved same observation",
+      "passed": true
+    },
+    {
+      "name": "b-energy receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "Derived event retains two parent references",
+      "passed": true
+    },
+    {
+      "name": "A independently recomputes received derived value",
+      "passed": true
+    },
+    {
+      "name": "b-power-alt bytes and roots match",
+      "passed": true
+    },
+    {
+      "name": "b-power-alt receiver retrieved same observation",
+      "passed": true
+    },
+    {
+      "name": "b-power-alt receipt inspected",
+      "passed": true
+    },
+    {
+      "name": "Conflicting observations stay visible; derived scalar withheld",
+      "passed": true
+    },
+    {
+      "name": "Prior derived event retained as history, not current conclusion",
+      "passed": true
+    }
+  ]
+}
