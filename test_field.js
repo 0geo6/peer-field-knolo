@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),C=require('./visual/field-core.js');
+const T=JSON.parse(fs.readFileSync('experiment3-results/trace.json'));
+const S=C.snapshots(T.journal),E=Object.fromEntries(T.events.map(e=>[e.id,e]));
+assert.equal(S.length,6);
+assert.deepEqual(new Set(C.visible(S[1],'C')),new Set(['c-reveal','ab-common']));
+assert.deepEqual(C.parents(E['ab-common'],C.visible(S[1],'C')),[{id:'a-light',available:false},{id:'b-sound',available:false}]);
+assert.equal(C.navigate('a-light',C.visible(S[1],'C')),null);
+assert.equal(C.navigate('ab-common',C.visible(S[1],'C')),'ab-common');
+assert.deepEqual(C.edges(T.events,C.visible(S[1],'C')),[]);
+assert.equal(C.visible(S[0],'D').length,0);
+assert.equal(C.visible(S[5],'D').length,9);
+assert.equal(C.edges(T.events,C.visible(S[5],'D')).length,11);
+assert.deepEqual(new Set(C.edges(T.events,C.visible(S[5],'D')).filter(x=>x[1]==='ab-plan').map(x=>x[0])),new Set(E['ab-plan'].parents));
+assert.equal(C.visible(S[5],'All').length,9);
+console.log('11 field navigation assertions passed.');

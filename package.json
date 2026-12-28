@@ -1,0 +1,14 @@
+{
+  "name": "peer-field",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@knolo/cli": "6.2.13",
+    "@knolo/box": "0.1.4",
+    "@knolo/mcp": "0.2.6"
+  },
+  "scripts": {
+    "test": "node test-ledger.js && node test_field.js && python3 crosscheck.py && python3 test_integrity.py && python3 verify_experiment3.py && python3 verify.py && python3 custom_pack.py verify custom-proof"
+  }
+}
