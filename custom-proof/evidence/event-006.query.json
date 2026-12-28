@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-cf999d1d4a8a30b3dd8b9db0a1fda20b2b9a5c44d3e393b49d69855812941627",
+      "kind": "chunk",
+      "excerpt": "source: skills/ledger-event-006/SKILL.md\nlocator: lines 6-9\n\n# PFLEDGERNODE006\n\nEVENT_JSON={\"id\":\"count-confirmed\",\"author\":\"Reviewer\",\"context\":\"stock-warehouse\",\"metric\":\"on_hand\",\"kind\":\"observation\",\"value\":9,\"scope\":\"shared\",\"parents\":[],\"supersedes\":[\"count\",\"count-alt\"]}",
+      "start": 0,
+      "end": 278,
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-7c6e3be9048eaab5df9fd51db3abc7dcd339ead347fadfca32ade3809b1d9a71",
+      "resultRoot": "sha256-1cd60854a0bcf7e04bbcc091af44a0aa635b1a824ab2dcb832dcb2fc8802328e",
+      "receiptId": "qr_a7892c9ca2ef46fab21f89f9",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-e77eb8e76d56e8d533a6e1f5631dcf849befebcd5370d9fbf4e4e501937f24d0",
+      "kind": "chunk",
+      "excerpt": "source: skills/ledger-event-006/SKILL.md\nlocator: lines 1-5\n\n---\nname: ledger-event-006\ndescription: Peer Field ledger event PFLEDGERNODE006. Local synthetic or user-provided evidence; retrieval is not validation.\n---",
+      "start": 0,
+      "end": 217,
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-7c6e3be9048eaab5df9fd51db3abc7dcd339ead347fadfca32ade3809b1d9a71",
+      "resultRoot": "sha256-1cd60854a0bcf7e04bbcc091af44a0aa635b1a824ab2dcb832dcb2fc8802328e",
+      "receiptId": "qr_a7892c9ca2ef46fab21f89f9",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_a7892c9ca2ef46fab21f89f9",
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-7c6e3be9048eaab5df9fd51db3abc7dcd339ead347fadfca32ade3809b1d9a71",
+      "resultRoot": "sha256-1cd60854a0bcf7e04bbcc091af44a0aa635b1a824ab2dcb832dcb2fc8802328e",
+      "match": "all"
+    }
+  ]
+}

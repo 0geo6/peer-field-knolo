@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-25fbabfc80fcbe09ea44d3254e277639a12518cba5632d7fcda1eeae1621e337",
+      "kind": "chunk",
+      "excerpt": "source: skills/ledger-event-008/SKILL.md\nlocator: lines 6-9\n\n# PFLEDGERNODE008\n\nEVENT_JSON={\"id\":\"allocation-revised\",\"author\":\"Checker\",\"context\":\"stock-warehouse\",\"metric\":\"can_allocate_4\",\"kind\":\"derived\",\"value\":false,\"scope\":\"shared\",\"parents\":[\"available-revised\"],\"supersedes\":[]}",
+      "start": 0,
+      "end": 287,
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-12c43945b18441e13d2a0962341f7bdf611920fe3c0c7c23b905356549a7973c",
+      "resultRoot": "sha256-bf8465ab17ba924ed68dd8136d5eed5bfe390cfd8d10566ce03a8e69dc05e735",
+      "receiptId": "qr_4ed63d8eb46c4fb1be9b7f7a",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-7a8d8fa7732fc9433950ca378ae2a733b5da15941dab3df49d0aa090647a59a4",
+      "kind": "chunk",
+      "excerpt": "source: skills/ledger-event-008/SKILL.md\nlocator: lines 1-5\n\n---\nname: ledger-event-008\ndescription: Peer Field ledger event PFLEDGERNODE008. Local synthetic or user-provided evidence; retrieval is not validation.\n---",
+      "start": 0,
+      "end": 217,
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-12c43945b18441e13d2a0962341f7bdf611920fe3c0c7c23b905356549a7973c",
+      "resultRoot": "sha256-bf8465ab17ba924ed68dd8136d5eed5bfe390cfd8d10566ce03a8e69dc05e735",
+      "receiptId": "qr_4ed63d8eb46c4fb1be9b7f7a",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_4ed63d8eb46c4fb1be9b7f7a",
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-12c43945b18441e13d2a0962341f7bdf611920fe3c0c7c23b905356549a7973c",
+      "resultRoot": "sha256-bf8465ab17ba924ed68dd8136d5eed5bfe390cfd8d10566ce03a8e69dc05e735",
+      "match": "all"
+    }
+  ]
+}

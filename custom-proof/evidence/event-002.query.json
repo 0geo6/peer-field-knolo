@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-8269d089c9926750d89b5dc9ed4936adae3319e4aeffc448e9c32522dad2bd30",
+      "kind": "chunk",
+      "excerpt": "source: skills/ledger-event-002/SKILL.md\nlocator: lines 6-9\n\n# PFLEDGERNODE002\n\nEVENT_JSON={\"id\":\"reserved\",\"author\":\"Sales\",\"context\":\"stock-warehouse\",\"metric\":\"reserved\",\"kind\":\"observation\",\"value\":7,\"scope\":\"shared\",\"parents\":[],\"supersedes\":[]}",
+      "start": 0,
+      "end": 250,
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-aa48e6d9e3c8e343df8e99e9ce0a6da0fe4fa846a7d0dba272b1d14ceaba63d6",
+      "resultRoot": "sha256-692956fac980f993dd24f7ed18ef2325b0adea035bfdd7b6f6df6f2caa9285a2",
+      "receiptId": "qr_69fada79d8f54640ae946967",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-d0ef4756f9017c67f3f643a56351b15cd6095ef5d151cee885ecad2fac478ff2",
+      "kind": "chunk",
+      "excerpt": "source: skills/ledger-event-002/SKILL.md\nlocator: lines 1-5\n\n---\nname: ledger-event-002\ndescription: Peer Field ledger event PFLEDGERNODE002. Local synthetic or user-provided evidence; retrieval is not validation.\n---",
+      "start": 0,
+      "end": 217,
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-aa48e6d9e3c8e343df8e99e9ce0a6da0fe4fa846a7d0dba272b1d14ceaba63d6",
+      "resultRoot": "sha256-692956fac980f993dd24f7ed18ef2325b0adea035bfdd7b6f6df6f2caa9285a2",
+      "receiptId": "qr_69fada79d8f54640ae946967",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_69fada79d8f54640ae946967",
+      "stateRoot": "sha256-81908a7250c9060e952b4fab806adda28cb25f99e03dadb14f86ea01e16ee1e0",
+      "planRoot": "sha256-aa48e6d9e3c8e343df8e99e9ce0a6da0fe4fa846a7d0dba272b1d14ceaba63d6",
+      "resultRoot": "sha256-692956fac980f993dd24f7ed18ef2325b0adea035bfdd7b6f6df6f2caa9285a2",
+      "match": "all"
+    }
+  ]
+}
